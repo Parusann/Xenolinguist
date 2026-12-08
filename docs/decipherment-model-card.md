@@ -69,6 +69,8 @@ At the M5/M6 implementation checkpoint, all 205 research tests and evaluation Ty
 
 ## Product and research decision
 
+The subsequent R1 development experiment reproduced the original structured decisions and isolated an interface effect on direct retrieval. Both models answered all eight direct-copy controls in plain text. Neither qualified for a training-balance intervention. [Development diagnosis](r1-abstention.md)
+
 The candidate failed the specialist release gate. The callable lexical constraint baseline remains available to application code. It handled 32/32 development lexical challenges correctly across eight lineages excluded from optimization, under an explicitly supplied finite-bijection assumption. Its proposals retain their supporting anchors and unresolved alternatives. [Product interface and demonstrations](decipherment-product-interface.md)
 
 This experiment measures a small training set, one adapter configuration, one seed, a constrained response interface and narrow supplied rule classes. It establishes local feasibility and a null lexical result for that configuration. Additional research needs a new reserved set and controlled comparisons of training data, adapter capacity and response policy. The released reserved traces serve reproducibility and regression work.

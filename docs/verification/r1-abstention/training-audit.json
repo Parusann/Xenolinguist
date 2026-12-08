@@ -1,0 +1,506 @@
+{
+  "format": "r1-loss-audit-v1",
+  "fixtureSha256": "ffc0329e46768e4dcf685fd1740633e225ed688aeaa0f1c7fe75fdd365c104dc",
+  "tokenizerSha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "episodes": 48,
+  "targets": {
+    "insufficient-evidence": 48,
+    "identified": 24,
+    "ambiguity": 24
+  },
+  "supervisedTokens": {
+    "envelope_boundary_or_eos": 1104,
+    "insufficient-evidence": 840,
+    "identified": 720,
+    "ambiguity": 395
+  },
+  "meanWithinUpdateTokenFraction": {
+    "envelope_boundary_or_eos": 0.3649795704048859,
+    "insufficient-evidence": 0.27774667007895326,
+    "identified": 0.2129024144869216,
+    "ambiguity": 0.14437134502923973
+  },
+  "maskedPromptTokens": 21668,
+  "rows": [
+    {
+      "episode": "e0",
+      "maskedPromptTokens": 459,
+      "supervisedTokens": 70,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "identified": 30
+      }
+    },
+    {
+      "episode": "e16",
+      "maskedPromptTokens": 443,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "ambiguity": 16,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e2",
+      "maskedPromptTokens": 460,
+      "supervisedTokens": 70,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "identified": 30
+      }
+    },
+    {
+      "episode": "e21",
+      "maskedPromptTokens": 443,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "ambiguity": 16,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e9",
+      "maskedPromptTokens": 462,
+      "supervisedTokens": 70,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "identified": 30
+      }
+    },
+    {
+      "episode": "e26",
+      "maskedPromptTokens": 441,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "ambiguity": 17
+      }
+    },
+    {
+      "episode": "e10",
+      "maskedPromptTokens": 461,
+      "supervisedTokens": 71,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "identified": 30,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e29",
+      "maskedPromptTokens": 444,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "ambiguity": 17
+      }
+    },
+    {
+      "episode": "e24",
+      "maskedPromptTokens": 459,
+      "supervisedTokens": 71,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "identified": 30,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e33",
+      "maskedPromptTokens": 444,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "ambiguity": 16,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e32",
+      "maskedPromptTokens": 458,
+      "supervisedTokens": 70,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "identified": 30
+      }
+    },
+    {
+      "episode": "e43",
+      "maskedPromptTokens": 440,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "ambiguity": 16,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e37",
+      "maskedPromptTokens": 456,
+      "supervisedTokens": 70,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "identified": 30
+      }
+    },
+    {
+      "episode": "e44",
+      "maskedPromptTokens": 445,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "ambiguity": 17
+      }
+    },
+    {
+      "episode": "e49",
+      "maskedPromptTokens": 461,
+      "supervisedTokens": 70,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "identified": 30
+      }
+    },
+    {
+      "episode": "e62",
+      "maskedPromptTokens": 446,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "ambiguity": 16,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e50",
+      "maskedPromptTokens": 466,
+      "supervisedTokens": 70,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "identified": 30
+      }
+    },
+    {
+      "episode": "e64",
+      "maskedPromptTokens": 441,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "ambiguity": 16,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e52",
+      "maskedPromptTokens": 458,
+      "supervisedTokens": 71,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "identified": 30,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e65",
+      "maskedPromptTokens": 442,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "ambiguity": 16,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e70",
+      "maskedPromptTokens": 461,
+      "supervisedTokens": 70,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "identified": 30
+      }
+    },
+    {
+      "episode": "e68",
+      "maskedPromptTokens": 439,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "ambiguity": 16,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e75",
+      "maskedPromptTokens": 458,
+      "supervisedTokens": 70,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "identified": 30
+      }
+    },
+    {
+      "episode": "e78",
+      "maskedPromptTokens": 441,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "ambiguity": 17
+      }
+    },
+    {
+      "episode": "e76",
+      "maskedPromptTokens": 457,
+      "supervisedTokens": 70,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "identified": 30
+      }
+    },
+    {
+      "episode": "e81",
+      "maskedPromptTokens": 438,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "ambiguity": 17
+      }
+    },
+    {
+      "episode": "e77",
+      "maskedPromptTokens": 459,
+      "supervisedTokens": 70,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "identified": 30
+      }
+    },
+    {
+      "episode": "e86",
+      "maskedPromptTokens": 448,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "ambiguity": 16,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e83",
+      "maskedPromptTokens": 457,
+      "supervisedTokens": 71,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "identified": 30,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e99",
+      "maskedPromptTokens": 443,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "ambiguity": 16,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e87",
+      "maskedPromptTokens": 462,
+      "supervisedTokens": 71,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "identified": 30,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e103",
+      "maskedPromptTokens": 444,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "ambiguity": 17
+      }
+    },
+    {
+      "episode": "e90",
+      "maskedPromptTokens": 461,
+      "supervisedTokens": 71,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "identified": 30,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e106",
+      "maskedPromptTokens": 446,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "ambiguity": 17
+      }
+    },
+    {
+      "episode": "e100",
+      "maskedPromptTokens": 458,
+      "supervisedTokens": 71,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "identified": 30,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e107",
+      "maskedPromptTokens": 441,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "ambiguity": 17
+      }
+    },
+    {
+      "episode": "e105",
+      "maskedPromptTokens": 455,
+      "supervisedTokens": 71,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "identified": 30,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e108",
+      "maskedPromptTokens": 444,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "ambiguity": 16,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e111",
+      "maskedPromptTokens": 462,
+      "supervisedTokens": 71,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "identified": 30,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e115",
+      "maskedPromptTokens": 445,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "ambiguity": 16,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e113",
+      "maskedPromptTokens": 461,
+      "supervisedTokens": 70,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "identified": 30
+      }
+    },
+    {
+      "episode": "e120",
+      "maskedPromptTokens": 445,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "ambiguity": 17
+      }
+    },
+    {
+      "episode": "e114",
+      "maskedPromptTokens": 462,
+      "supervisedTokens": 71,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "identified": 30,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e121",
+      "maskedPromptTokens": 442,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "ambiguity": 17
+      }
+    },
+    {
+      "episode": "e118",
+      "maskedPromptTokens": 463,
+      "supervisedTokens": 70,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "identified": 30
+      }
+    },
+    {
+      "episode": "e123",
+      "maskedPromptTokens": 444,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "ambiguity": 16,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e139",
+      "maskedPromptTokens": 460,
+      "supervisedTokens": 71,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "identified": 30,
+        "insufficient-evidence": 18
+      }
+    },
+    {
+      "episode": "e143",
+      "maskedPromptTokens": 443,
+      "supervisedTokens": 57,
+      "tokensBySpan": {
+        "envelope_boundary_or_eos": 23,
+        "insufficient-evidence": 17,
+        "ambiguity": 17
+      }
+    }
+  ]
+}

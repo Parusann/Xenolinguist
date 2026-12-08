@@ -48,7 +48,7 @@ Atlas's 550 correct emitted proposals across its 128-case controlled study valid
 
 ## What should happen next
 
-1. **Diagnose the all-abstention result using development data.** Separate response-format constraints, uncertainty policy and target balance. Retain per-case raw predictions, useful-answer coverage and false claims. Do not spend on a larger training run until a small controlled intervention improves the declared development behavior.
+1. **Completed December 8, 2026.** Both models retrieved all eight directly stated meanings with plain-text responses. Inference by elimination remained unreliable, and the training-balance criterion did not trigger. [R1 diagnosis and per-case results](r1-abstention.md)
 2. **Produce an independent linguistic-quality result.** Curate a licensed held-out form-prediction task with supplied relatives, family-aware separation, unrelated/borrowing controls and simple alignment baselines. Freeze the data and scorer independently of tuning. Publish coverage and errors, including unsupported proposals.
 3. **Choose one justified model experiment.** Freeze one change, matched base/symbolic controls, resource bounds and a fresh holdout before final evaluation. The original reserved set has been inspected and must not become a reusable tuning target.
 4. **Prepare recovery for irreplaceable data.** Add a genuinely independent copy and portable key recovery, provision roles on a clean host, test a full restore, and establish retention plus deletion handling. Keep the current E: test setup until that separate storage decision is made.

@@ -1,5 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { localChat } from './model.js';
+import { verifyRow } from './r1-capture.js';
 import { arms, conditions, counts, developmentCases, grade, requestFor, schedule, type Capture } from './r1.js';
 
 const cases = developmentCases();
@@ -54,6 +55,16 @@ describe('R1 paired development diagnosis', () => {
     const result = grade(solvable, 'json', body(JSON.stringify({ kind: 'final', response: { protocol: solvable.learner.protocol, predictions } })));
     expect(counts(result)).toMatchObject({ exact: 1, unsupported: 0, strictCorrect: 1 });
     expect(result.find(i => i.id === known.id)!.strict?.falseClaim).toBe(true);
+  });
+
+  it('rejects a retained cell with a substituted request, model or run position', () => {
+    const cell = schedule(cases)[0];
+    const request = requestFor(cases[0], cell.condition);
+    const row = { cell, request, elapsedMs: 10, capture: { body: { model: 'fixture' } } };
+    expect(() => verifyRow(row, cell, request, 'fixture')).not.toThrow();
+    expect(() => verifyRow(row, { ...cell, pass: 2 }, request, 'fixture')).toThrow('Schedule');
+    expect(() => verifyRow(row, cell, { ...request, format: null }, 'fixture')).toThrow('request');
+    expect(() => verifyRow(row, cell, request, 'other')).toThrow('identity');
   });
 
   afterEach(() => { vi.unstubAllGlobals(); vi.unstubAllEnvs(); });
