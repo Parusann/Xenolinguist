@@ -7,7 +7,8 @@ import { checkHypothesis, hypothesisSchema } from './tools.js';
 export const PROMPT_VERSION = 'decipherment-prompt-2';
 export type ModelConfig = { name: string; digest: string; seed: number; numCtx: number; promptVersion?: 'decipherment-prompt-1' | 'decipherment-prompt-2' };
 type Message = { role: 'system' | 'user' | 'assistant'; content: string };
-export type ChatRequest = { messages: Message[]; options: { temperature: number; num_ctx: number; num_predict: number; seed: number }; format?: Record<string, unknown> };
+// Omitted uses the existing JSON default. Null explicitly requests ordinary decoding.
+export type ChatRequest = { messages: Message[]; options: { temperature: number; num_ctx: number; num_predict: number; seed: number }; format?: Record<string, unknown> | null };
 export type Transport = (request: ChatRequest, config: ModelConfig, signal: AbortSignal) => Promise<Record<string, any>>;
 export type ModelResult = {
   outcome: { status: 'complete'; response: unknown } | { status: 'timeout' | 'error'; message: string };
@@ -71,7 +72,7 @@ export const localChat: Transport = async (request, config, signal) => {
   if (model.digest !== config.digest) throw new Error('Model digest differs from pinned run');
   const response = await fetch(localOllamaUrl() + '/api/chat', { method: 'POST', redirect: 'error', signal,
     headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ model: config.name, ...request, stream: false,
-      think: false, format: request.format ?? 'json', keep_alive: '10m', truncate: false }) });
+      think: false, ...(request.format === null ? {} : { format: request.format ?? 'json' }), keep_alive: '10m', truncate: false }) });
   if (!response.ok) throw new Error('Local inference HTTP ' + response.status);
   const reader = response.body?.getReader();
   if (!reader) throw new Error('Missing inference body');
