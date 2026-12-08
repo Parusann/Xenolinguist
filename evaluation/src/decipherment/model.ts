@@ -72,7 +72,7 @@ export const localChat: Transport = async (request, config, signal) => {
   if (model.digest !== config.digest) throw new Error('Model digest differs from pinned run');
   const response = await fetch(localOllamaUrl() + '/api/chat', { method: 'POST', redirect: 'error', signal,
     headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ model: config.name, ...request, stream: false,
-      think: false, ...(request.format === null ? {} : { format: request.format ?? 'json' }), keep_alive: '10m', truncate: false }) });
+      think: false, format: request.format === null ? undefined : request.format ?? 'json', keep_alive: '10m', truncate: false }) });
   if (!response.ok) throw new Error('Local inference HTTP ' + response.status);
   const reader = response.body?.getReader();
   if (!reader) throw new Error('Missing inference body');
