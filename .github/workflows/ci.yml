@@ -34,6 +34,8 @@ jobs:
       - run: npm run evaluate:elicitation -- ci
       - run: npm run evaluate:unicode
       - run: npm run evaluate:abstention
+      - run: python evaluation/src/reflex/prepare.py --verify
+      - run: npm run evaluate:reflex
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e:run
       - run: npm run test:public
