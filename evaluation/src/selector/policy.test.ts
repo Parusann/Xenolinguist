@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import test from 'node:test';
+import { test } from 'vitest';
 import { available, choose, decode, fit, hash, type Bundle } from './policy.js';
 import { passes } from './report.js';
 import { stimulus } from './stimuli.js';

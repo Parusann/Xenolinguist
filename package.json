@@ -38,7 +38,7 @@
     "evaluate:unicode": "tsx evaluation/src/unicode-benchmark.ts",
     "evaluate:abstention": "tsx evaluation/src/decipherment/r1-report.ts verify docs/verification/r1-abstention",
     "evaluate:reflex": "tsx evaluation/src/reflex/verify.ts",
-    "evaluate:selector": "tsx --test evaluation/src/selector/policy.test.ts && tsx evaluation/src/selector/report.ts verify",
+    "evaluate:selector": "npm test -w server -- ../evaluation/src/selector/policy.test.ts && tsx evaluation/src/selector/report.ts verify",
     "evaluate:ci": "tsx evaluation/src/runner.ts evaluation/configs/ci.json",
     "evaluate:full": "tsx evaluation/src/runner.ts evaluation/configs/baseline.json",
     "evaluate:verify": "tsx evaluation/src/verify.ts",
