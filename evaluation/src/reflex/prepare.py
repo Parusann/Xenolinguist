@@ -26,8 +26,8 @@ def bucket(concept):
     return int(rank('r2-v1', concept)[:8], 16) % 10
 
 
-def read_source(key, lock):
-    archive = FIXTURE / 'upstream' / (key + '.zip')
+def read_source(key, lock, fixture=FIXTURE, include=None):
+    archive = fixture / 'upstream' / (key + '.zip')
     if sha(archive.read_bytes()) != lock['archiveSha256']:
         raise ValueError('Source archive changed: ' + key)
     with zipfile.ZipFile(archive) as z:
@@ -63,6 +63,8 @@ def read_source(key, lock):
             reason = 'absent, multiple or doubtful expert set'
         elif not 1 <= len(tokens) <= 48:
             reason = 'missing or overlong segmentation'
+        elif include and not include(r, judged[0], tokens):
+            reason = 'outside study-specific form criteria'
         else:
             if r['Loan'] not in ('true', 'false', ''):
                 raise ValueError('Unexpected loan annotation')
