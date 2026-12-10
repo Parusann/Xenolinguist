@@ -12,6 +12,7 @@
   },
   "settings": {
     "grammar": "root ::= \"A\" | \"B\" | \"C\"",
+    "logit_bias": [[32, 80], [33, 80], [34, 80]],
     "n_predict": 1,
     "temperature": 1.0,
     "seed": 17,

@@ -56,9 +56,13 @@ const byRank = (prefix: string) => (a: { id: string }, b: { id: string }) =>
 
 export async function training() {
   const { pairs } = await loadInputs('development');
+  const first = jsonLines<{provenance:string}>(await readFile(path.join(fixture, 'initial-train.labels.jsonl')));
+  const used = new Set(first.map(row => row.provenance));
+  const priorPrompts = await attemptedMessages();
   const buckets: Training[][] = [[], [], [], []];
   const sources: Source[] = [];
   for (const [pair, anchors] of pairs) for (const a of anchors) {
+    if (used.has(pair + '/' + a.id)) continue;
     const rest = anchors.filter(b => b.id !== a.id).slice(0, 12);
     if (rest.length < 4) continue;
     for (const shifted of [false, true]) {
@@ -72,7 +76,7 @@ export async function training() {
     const r = stimulus(s.id, s.source, s.anchors);
     const label = target(r, s.gold), group = s.gold.panel === 'mispaired' ? 3 : label;
     const fingerprint = sha(JSON.stringify(r.messages));
-    if (buckets[group].length >= [16,16,8,8][group] || seen.has(fingerprint)) continue;
+    if (buckets[group].length >= [16,16,8,8][group] || seen.has(fingerprint) || priorPrompts.has(fingerprint)) continue;
     buckets[group].push({ request: r, gold: s.gold, target: label, provenance: s.provenance });
     seen.add(fingerprint);
     if (seen.size === 48) break;
@@ -83,17 +87,27 @@ export async function training() {
 
 export async function development() {
   const output: Training[] = [];
+  const excluded = new Set(jsonLines<Request>(await readFile(path.join(fixture, 'initial-development.requests.jsonl'))).map(r => r.id));
+  const prior = await attemptedMessages();
   for (const [split, panel, max] of [['development','related',16], ['reserved','unrelated',8]] as const) {
     const { pairs, queries } = await loadInputs(split);
     const gold = jsonLines<Gold>(await readFile(path.join(r2, split + '.gold.jsonl')));
     const ix = new Map(queries.map(q => [q.id, q]));
-    for (const g of gold.filter(g => g.panel === panel).sort(byRank('r3-dev')).slice(0, max)) {
+    let added = 0;
+    for (const g of gold.filter(g => g.panel === panel && !excluded.has(g.id)).sort(byRank('r3-dev'))) {
       const q = ix.get(g.id)!;
       const r = stimulus(q.id, q.source, pairs.get(q.pairId)!.slice(0,12));
+      if (prior.has(sha(JSON.stringify(r.messages)))) continue;
       output.push({ request: r, gold: g, target: target(r, g), provenance: q.pairId });
+      if (++added === max) break;
     }
+    if (added !== max) throw new Error('Replacement development schedule is incomplete');
   }
   return output;
+}
+async function attemptedMessages() {
+  const captured = await Promise.all(['train','development'].map(s => readFile(path.join(fixture, 'initial-' + s + '.requests.jsonl'))));
+  return new Set(captured.flatMap(raw => jsonLines<Request>(raw).map(r => sha(JSON.stringify(r.messages)))));
 }
 export async function reserved(): Promise<Request[]> {
   const bytes = await readFile(path.join(fixture,'reserved.inputs.jsonl'));
@@ -111,7 +125,7 @@ export const lines = (rows: unknown[]) => rows.map(r => JSON.stringify(r) + '\n'
 export async function materialize(verify: boolean) {
   const train = await training(), dev = await development();
   const inputs = { train: train.map(v => v.request), development: dev.map(v => v.request), reserved: await reserved() };
-  const blocked = new Set<string>();
+  const blocked = await attemptedMessages();
   for (const rows of Object.values(inputs)) for (const r of rows) {
     const digest = sha(JSON.stringify(r.messages));
     if (blocked.has(digest)) throw new Error('Repeated learner input');
@@ -124,6 +138,8 @@ export async function materialize(verify: boolean) {
   for (const [name, content] of Object.entries(files)) {
     if (verify) {
       if ((await readFile(path.join(fixture, name), 'utf8')) !== content) throw new Error('Stimulus mismatch: ' + name);
+    } else if (name === 'reserved.requests.jsonl') {
+      if (await readFile(path.join(fixture, name), 'utf8') !== content) throw new Error('Reserved schedule changed');
     } else await writeFile(path.join(fixture, name), content, { flag:'wx' });
   }
   console.log('Verified three disjoint schedules: 48 fit, 24 development, ' + inputs.reserved.length + ' reserved.');

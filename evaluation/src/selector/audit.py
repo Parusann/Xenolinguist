@@ -16,6 +16,12 @@ def lines(path):
 
 
 def recount():
+    for split, size, failures in [('train', 48, 42), ('development', 24, 21)]:
+        name = 'initial-' + split
+        attempted = json.loads(gzip.decompress((OUT / (name + '.json.gz')).read_bytes()))
+        scheduled = (FIX / (name + '.requests.jsonl')).read_bytes()
+        assert hashlib.sha256(scheduled).hexdigest() == attempted['meta']['requestSha256']
+        assert len(attempted['rows']) == size and sum('failure' in r for r in attempted['rows']) == failures
     head = (OUT / 'head.json').read_bytes()
     weights = json.loads(head)['weights']
     archive = (OUT / 'reserved.json.gz').read_bytes()

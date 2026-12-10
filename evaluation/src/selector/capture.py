@@ -16,7 +16,8 @@ OUT = ROOT / 'docs/verification/r3-selector'
 MODEL_SHA = '6caa9ba7071e827ea4d2d06dea2781b2d9660cba90163a305ebb45d1bb00d759'
 EXE_SHA = '99ac847e06a7d8515b38ce24b8aee52753003456f2a4c8c47992a42a7a932ed5'
 URL = 'http://127.0.0.1:11440'
-FORMAT = {'grammar': 'root ::= "A" | "B" | "C"', 'n_predict': 1, 'temperature': 1.0, 'seed': 17,
+FORMAT = {'grammar': 'root ::= "A" | "B" | "C"', 'logit_bias': [[32, 80], [33, 80], [34, 80]],
+          'n_predict': 1, 'temperature': 1.0, 'seed': 17,
           'top_k': 0, 'top_p': 1.0, 'min_p': 0.0, 'repeat_penalty': 1.0, 'samplers': ['temperature'],
           'n_probs': 3, 'post_sampling_probs': True, 'return_tokens': True, 'cache_prompt': False, 'stream': False}
 
@@ -87,9 +88,11 @@ def run(work, split):
         raise ValueError('Runtime seal mismatch')
     runtime = server_identity(seal)
     if split == 'probe':
-        row = {}
-        capture_one({'messages': [{'role': 'user', 'content': 'Return one letter A, B or C.'}]}, runtime, row, time.monotonic()+90)
-        print(json.dumps({'runtime': runtime,'top':row['response']['completion_probabilities'][0]['top_probs']}))
+        for message in ('Return one letter A, B or C.', 'Describe how to make a salad in ten sentences.',
+                        'Repeat the word zebra.', 'Return only the number 932.'):
+            row = {}
+            capture_one({'messages': [{'role': 'user', 'content': message}]}, runtime, row, time.monotonic()+90)
+            print(json.dumps({'runtime': runtime,'top':row['response']['completion_probabilities'][0]['top_probs']}))
         return
     if (OUT / (split + '.json.gz')).exists():
         raise ValueError('This split already has a retained capture')
@@ -106,7 +109,7 @@ def run(work, split):
         head_sha = digest((OUT / 'head.json').read_bytes())
     meta = {'split': split, 'requestSha256': digest(requests), 'runtime': runtime, 'settings': FORMAT,
             'candidateSha256': head_sha, 'inputTokenCap': 1536, 'commit': subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()}
-    directory = work / split
+    directory = work / ('corrected-' + split)
     directory.mkdir(exist_ok=True)
     metafile = directory / 'meta.json'
     if metafile.exists():

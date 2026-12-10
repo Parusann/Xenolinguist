@@ -24,6 +24,14 @@ Use the original BF16 GGUF on the local Radeon RX 7900 XTX through llama.cpp b98
 
 ## Comparators and decision
 
+### Acquisition amendment before fitting
+
+The original capture at `760c859` failed to return a complete three-letter distribution on 42/48 training and 21/24 development cases. The grammar constrained the chosen letter, but the returned probability list sometimes included an outside token. The fit stopped. Commit `481c410` preserves both original response archives, including every failed case. At that point the reserved panel had received zero calls.
+
+For the corrected acquisition, add the same +80 logit bias to each of the three single-token actions before requesting top probabilities. The identical offset preserves their relative log odds to floating-point precision. Validate all three token identities and unit probability mass on every response. Four neutral preflight prompts include instructions to generate outside the allowed alphabet. Exclude every previously attempted prompt, every previous training pair/query combination and every previous development case ID before taking the next examples in the existing deterministic order. Use the original recipe, scoring code, reserve schedule and qualification criteria. Each corrected split has the same resource bounds. Report the initial attempt separately in the resource accounting.
+
+### Qualification
+
 Retain raw Qwen, copying, alignment, lookup, the Atlas conservative method, always abstain and an anchor-only control. The latter emits the available option with the most exact leave-one-out hits if at least half the anchors are exact, breaking ties in favor of copying. Report related exact forms per scheduled case, emitted precision/coverage, exact changes, wrong proposals, unrelated emissions, failures, attainable exact forms across A and B, and family-specific results. A cross-family emission counts as unsupported regardless of surface coincidence.
 
 The candidate qualifies only if it recovers at least one more exact related form than both raw Qwen and copying, recovers at least one exact non-copy form, reaches at least 50% related emission precision, makes at most two more wrong related assertions than raw Qwen, emits at most one unrelated assertion and no more than raw Qwen, with zero model failures. Otherwise stop the candidate and retain the null result. The additive head is separate from the base weights; any successful deployment variant needs its own precision-specific verification before use.
