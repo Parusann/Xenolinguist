@@ -1,0 +1,48 @@
+{
+  "format": "r3-reserve-v1",
+  "inputs": "92cde2db078a32fc5cd0c0d61777549bfc4eccd485cfb3ea135d0de3e062930b",
+  "gold": "0468575155d35e23647ce6c9df3487986a8bd77ada06be60a6197bfd0597dfa0",
+  "sourceRows": {
+    "burmish": {
+      "absent, multiple or doubtful expert set": 412,
+      "eligible": 1646,
+      "unclassified language or missing concept": 4,
+      "multiple forms in language and concept": 14
+    },
+    "tupian": {
+      "eligible": 15936,
+      "absent, multiple or doubtful expert set": 2523,
+      "multiple forms in language and concept": 3489,
+      "unclassified language or missing concept": 3056
+    }
+  },
+  "r2BlockedConcepts": 209,
+  "r2BlockedHash": "5c38f6b2437ba241f3d9410cb3bcd5b7b034ec2cbff9909f41d7a226c9137da0",
+  "freshConcepts": 67,
+  "cases": 72,
+  "languages": {
+    "burmish": [
+      "Achang",
+      "WrittenBurmese",
+      "Lashi",
+      "Maru",
+      "Zaiwa",
+      "Phon",
+      "Bela"
+    ],
+    "tupian": [
+      "Xipaya",
+      "Teko",
+      "Juruna",
+      "Tupari",
+      "Kaapor",
+      "Tapirape",
+      "Tembe",
+      "Mawe",
+      "Parintintin",
+      "Aweti",
+      "SuruiAikewara",
+      "Guarani"
+    ]
+  }
+}

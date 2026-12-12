@@ -1,0 +1,37 @@
+# R3 frozen three-action selector experiment
+
+Parusan Natheeswaran · December 9, 2026
+
+R1 showed sensitivity to output format. R2 found a few exact changes and many unsupported guesses. Test one intervention: fit an additive linear decision layer on a frozen Qwen3-4B-Instruct-2507 model to choose the donor form (A), the frozen R2 alignment proposal (B), or abstention (C). There is no free-form generation or vocabulary expansion. Disable B when it is unavailable or identical to A. Both model arms use the same forward pass, BF16 weights at revision `cdbee75f17c01a7cc42f958dc650907174af0554`, tokenizer/chat template, evidence and action mask.
+
+## Evidence and supervision
+
+Use at most twelve calibration anchors. For each, leave it out and predict it from the others. The prompt contains the pairs, donor query, two options and numeric features computed exclusively from these anchors. The eight layer inputs are an intercept, copy exact rate, alignment exact rate, alignment emission rate, changed-form wins over copying per anchor, lost copy hits per anchor, fraction of query token positions observed in the donor anchors, and anchor count divided by twelve. Expose all seven measured features to both model arms. Hide names, concepts, panel, labels and query answer.
+
+Train only on public R2 Japonic development calibration records. Hold out one anchor at a time and take the first twelve remaining anchors in their original order. Take sixteen distinct inputs per action by deterministic SHA-256 order: sixteen exact copies, sixteen exact distinct alignments, eight natural cases where neither option works, and eight deliberately mispaired calibration contexts labeled abstain. Derange the target sides by a one-position cyclic shift for the last group and retain its explicit synthetic provenance. Deduplicate identical learner inputs. The correct choice is A for ties with copying. Training balance is deliberate and does not estimate a language-family prior.
+
+Use sixteen original R2 Japonic related queries and eight previously reported R2 unrelated controls, selected by hash, for development reporting only. Freeze all labels, code, model revision, recipe and pass criteria before collecting real model outputs. Stop after one fitted candidate; development results cannot change it.
+
+## Fresh external holdout
+
+Use the pinned CC BY 4.0 TuLeD v0.12 and Mann Burmish v1.2 CLDF sources. Exclude every Concepticon ID used for calibration or scoring anywhere in R2 from the R3 final query concepts. R3 reserve calibration uses only R2-used concepts in the two new source families. Keep uniquely recorded, single-morpheme, whole-form expert entries with a non-doubtful, single cognate-set annotation, a known family and no affirmative loan flag. Limit transcriptions to 1–24 NFC tokens. One donor and one target language must supply at least five eligible calibration concepts. Bound to twelve. Use ranked within-family cognate pairs for positive cases and meaning-matched cross-family pairs for unrelated controls. Choose one query per concept per family and panel, up to 24 positives and 12 negatives per family. Partition languages into donor and target roles per concept so a hidden target never becomes another query's visible donor. Hash-based selections must not depend on whether a predictor would be right. Missing loan annotations and public pretraining exposure limit interpretation.
+
+## Recipe and resources
+
+Measure the model's next-token probabilities conditional on the three letters A, B and C, using the same chat template throughout. Both arms use the natural logarithms of the three probabilities divided by four. Normalization over the letters adds a common offset to their logits, which cancels when choosing an action. Mask unavailable B before choosing or fitting. Start the 3-by-8 additive layer at zero. Minimize mean masked cross-entropy with 600 full-batch gradient-descent updates, learning rate 0.4 and L2 coefficient 0.02 on non-intercept weights. Use the last update. Record the training fixture, frozen coefficients, original probability responses, exact token IDs, requests, calls, elapsed time and token totals. Break action ties in A, B, C order. Run each case once.
+
+Use the original BF16 GGUF on the local Radeon RX 7900 XTX through llama.cpp b9873 with Vulkan, a 2,048-token context, one server slot, four host threads and seed 17. The launcher checks the executable and model SHA-256 digests. The capture runs one next-token forward per input, at temperature one, with a three-letter grammar. Limit to 1,536 input tokens, one inference per scheduled case, 30 minutes of capture time per split and no paid compute. A timed-out, invalid or missing result stays in the denominator as a failure. A preflight failure before study inference may be repaired. Freeze the candidate and development report before the single reserved capture. Preserve partial reserve outputs if capture is interrupted and prohibit replaying previously attempted cases as new inference. Offline replay regenerates scores from the original outputs.
+
+## Comparators and decision
+
+### Acquisition amendment before fitting
+
+The original capture at `760c859` failed to return a complete three-letter distribution on 42/48 training and 21/24 development cases. The grammar constrained the chosen letter, but the returned probability list sometimes included an outside token. The fit stopped. Commit `481c410` preserves both original response archives, including every failed case. At that point the reserved panel had received zero calls.
+
+For the corrected acquisition, add the same +80 logit bias to each of the three single-token actions before requesting top probabilities. The identical offset preserves their relative log odds to floating-point precision. Validate all three token identities and unit probability mass on every response. Four neutral preflight prompts include instructions to generate outside the allowed alphabet. Exclude every previously attempted prompt, every previous training pair/query combination and every previous development case ID before taking the next examples in the existing deterministic order. Use the original recipe, scoring code, reserve schedule and qualification criteria. Each corrected split has the same resource bounds. Report the initial attempt separately in the resource accounting.
+
+### Qualification
+
+Retain raw Qwen, copying, alignment, lookup, the Atlas conservative method, always abstain and an anchor-only control. The latter emits the available option with the most exact leave-one-out hits if at least half the anchors are exact, breaking ties in favor of copying. Report related exact forms per scheduled case, emitted precision/coverage, exact changes, wrong proposals, unrelated emissions, failures, attainable exact forms across A and B, and family-specific results. A cross-family emission counts as unsupported regardless of surface coincidence.
+
+The candidate qualifies only if it recovers at least one more exact related form than both raw Qwen and copying, recovers at least one exact non-copy form, reaches at least 50% related emission precision, makes at most two more wrong related assertions than raw Qwen, emits at most one unrelated assertion and no more than raw Qwen, with zero model failures. Otherwise stop the candidate and retain the null result. The additive head is separate from the base weights; any successful deployment variant needs its own precision-specific verification before use.

@@ -60,3 +60,15 @@ docs/verification/w23-acoustic-pilot/*.json -text
 docs/verification/w25-release/*.json -text whitespace=cr-at-eol
 docs/verification/w26-demo/*.json -text whitespace=cr-at-eol
 docs/verification/w26-demo/*.mp4 binary
+
+# Preserve licensed reference corpus bytes and recorded SHA-256 identities.
+evaluation/fixtures/reference/wold-pilot/** -text -whitespace
+evaluation/fixtures/reference/wals-pilot/** -text -whitespace
+evaluation/fixtures/reflex-v1/*.jsonl text eol=lf
+evaluation/fixtures/reflex-v1/*.json text eol=lf
+evaluation/fixtures/reflex-v1/upstream/*.zip binary
+evaluation/fixtures/selector-v1/*.json* text eol=lf
+evaluation/fixtures/selector-v1/upstream/*.zip binary
+docs/verification/r3-selector/*.json* text eol=lf
+docs/verification/r3-selector/*.gz binary
+cloud/prepare-recovery-ci.sh text eol=lf

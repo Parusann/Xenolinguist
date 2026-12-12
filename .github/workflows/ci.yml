@@ -11,6 +11,9 @@ concurrency:
   cancel-in-progress: true
 jobs:
   regression:
+    env:
+      # The CPU binding ships in the package; source checks do not need CUDA downloads.
+      ONNXRUNTIME_NODE_INSTALL: skip
     strategy:
       fail-fast: false
       matrix:
@@ -30,6 +33,12 @@ jobs:
       - run: npm run evaluate:numbers -- evaluation
       - run: npm run evaluate:elicitation -- ci
       - run: npm run evaluate:unicode
+      - run: npm run evaluate:abstention
+      - run: python evaluation/src/reflex/prepare.py --verify
+      - run: npm run evaluate:reflex
+      - run: python evaluation/src/selector/fixture.py --verify
+      - run: npm run evaluate:selector
+      - run: python evaluation/src/selector/audit.py
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e:run
       - run: npm run test:public
