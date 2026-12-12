@@ -113,7 +113,9 @@ function System({ status }: { status?: Status }) {
       <dt>Pending object deletions</dt><dd>{status?.deletion.pendingObjects ?? '—'}</dd><dt>Last cleanup</dt><dd>{status?.worker.lastCleanupAt ? new Date(status.worker.lastCleanupAt).toLocaleString() : 'Awaiting the first scan'}</dd>
       <dt>Last worker error</dt><dd>{status?.worker.lastError ?? 'None'}</dd><dt>Required subscriptions</dt><dd>$0 per month</dd></dl><p className="form-help">Electricity and future storage purchases are separate. No paid API calls are required.</p></article>
     <article className="panel"><h2>Recovery</h2><p>{status?.backup?.lastVerifiedAt ? 'Last verified restore: ' + new Date(status.backup.lastVerifiedAt).toLocaleString() : 'No verified restore has been recorded yet.'}</p>
-      <Notice>{status?.backup?.independent ? 'An independent backup location is configured.' : 'Current snapshots use the same hard drive. Add an independent copy before storing irreplaceable submissions.'}</Notice>
+      <Notice>{status?.backup?.portableVerifiedAt
+        ? 'Separate disk copy verified on ' + new Date(status.backup.portableVerifiedAt).toLocaleString() + '. Keep the recovery key separately.'
+        : 'A verified separate disk copy is unavailable. Connect the backup disk or export a fresh copy before storing irreplaceable submissions.'}</Notice>
       {status?.backup?.stale && <p>A new verified recovery snapshot is due.</p>}</article></div>
     {status?.backup?.lastAttemptSucceeded === false && <Notice error>The latest recovery attempt failed. Check the local recovery log. The previous verified snapshot remains recorded.</Notice>}
     <DesktopConnections /><section className="panel limits"><h2>Personal beta scope</h2><p>5 MiB per upload · 5,000 rows · 10 languages · 20 versions per language · 256 MiB per account</p>

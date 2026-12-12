@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { createHash, randomBytes, randomUUID } from 'node:crypto';
 import { createServer } from 'node:http';
-import { mkdir, readFile, readdir, realpath, rm, writeFile } from 'node:fs/promises';
+import { chmod, mkdir, readFile, readdir, realpath, rm, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { loadConfig, type AtlasConfig } from './config.js';
 import { testFixture } from './test-fixture.js';
@@ -120,19 +120,38 @@ async function recover() {
   const file = path.join(pack.parentPath, pack.name);
   assert.equal(await realpath(file), file);
   assert(file.startsWith(data + path.sep));
+  const mode = (await stat(file)).mode & 0o777;
   const bytes = await readFile(file), broken = Buffer.from(bytes);
   broken[0] ^= 1;
+  // Linux restic packs are read-only. Permit this controlled fault only on the disposable fixture.
+  if (process.platform !== 'win32') await chmod(file, 0o600);
   try {
     await writeFile(file, broken);
     await assert.rejects(check(key, proof.inventory), /restic.*failed/iu);
-  } finally { await writeFile(file, bytes); }
+  } finally {
+    await writeFile(file, bytes);
+    if (process.platform !== 'win32') await chmod(file, mode);
+  }
   const restored = await restorePortable(config, selected, newest, key, proof.inventory, proof.database, inspect);
   assert.equal(restored.restoredAccounts, 2); assert.equal(restored.replayedReports, 1); assert.equal(restored.objects, 3);
   assert.equal(restored.reconciliation?.removedDatasets, 1);
   // Both services run on the same loopback address and share the sign-in rate limit.
   await new Promise(resolve => setTimeout(resolve, 11000));
-  const latest = await restorePortable(config, newest, newest, key, proof.inventory, proof.database, inspect);
+  const latest = await restorePortable(config, newest, newest, key, proof.inventory, proof.database, inspect, !local);
   assert.equal(latest.reconciliation?.removedDatasets, 0);
+  // Only the ephemeral destination runner keeps a recovered database after the verifier closes.
+  if (!local) {
+    assert(latest.offline);
+    const recovered = new URL(config.adminDatabaseUrl!);
+    recovered.pathname = '/' + latest.offline.database;
+    const reopened = atlasPool(recovered.toString(), 1);
+    try {
+      assert.equal((await reopened.query('SELECT id FROM atlas.dataset_versions')).rowCount, 2);
+      assert.equal((await reopened.query("SELECT id FROM atlas.jobs WHERE status='complete'")).rowCount, 1);
+      assert.equal((await readdir(latest.offline.objects)).length, 2);
+      assert.deepEqual(await readdir(path.dirname(latest.offline.objects)), ['objects']);
+    } finally { await reopened.end(); }
+  }
   const evidence = { checkedAt: new Date().toISOString(), mode: local ? 'local-source-retired' : 'separate-ci-jobs',
     sourceDatabaseAbsent: true, limitedRoles: 3, rejected: ['wrong key', 'wrong inventory receipt', 'damaged pack'],
     signInsPerRestore: 2, privateAccessChecked: true, retainedVersions: 2, deletedEvidenceUnavailable: true,

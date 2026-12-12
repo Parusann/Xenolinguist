@@ -26,4 +26,13 @@ if (Test-Path -LiteralPath $backupStatusFile) {
         $report.lastRecoveryAttemptSucceeded = $backupRecord.lastAttemptSucceeded
     }
 }
+Push-Location $ResearchWorkspace.Source
+try {
+    $summary = & $ResearchWorkspace.Node --import tsx --input-type=module -e "import { backupStatus } from './cloud/src/backup-status.ts'; console.log(JSON.stringify(await backupStatus(process.env.XENO_RESEARCH_ROOT)))"
+    if ($LASTEXITCODE -eq 0) {
+        $status = $summary | ConvertFrom-Json
+        $report.independentBackupConfigured = $status.independent
+        $report.portableVerifiedAt = $status.portableVerifiedAt
+    }
+} finally { Pop-Location }
 $report | ConvertTo-Json -Depth 4

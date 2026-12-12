@@ -1,6 +1,51 @@
 # HDD recovery and performance
 
-The initial Atlas stores reproducible test data on the prepared research HDD. Required hosting, API and GPU subscriptions remain $0. Electricity and future storage purchases are unmeasured. PostgreSQL, object storage, binaries, caches, temporary recovery files and the encrypted repository all use that drive.
+Atlas keeps its database, raw files, private staging and local snapshots on the prepared research HDD. A separate NTFS disk can hold encrypted portable generations. A generation contains an independently encrypted copy of one exact snapshot, a later encrypted inventory of datasets still eligible for recovery, and a receipt with the two identifiers. Each generation has its own restic repository. Electricity and future storage purchases are unmeasured.
+
+## Protect a second disk
+
+Run the following from the checkout in PowerShell 7. The default destination is the dedicated Xenolinguist-Recovery folder on D:. Use `-Drive F` for another approved destination. The launcher checks disk numbers and rejects the primary disk, linked directories, an unhealthy volume and an existing folder without its Atlas marker.
+
+~~~powershell
+./scripts/atlas-start.ps1 -DatabaseOnly
+./scripts/atlas-portable.ps1 -Action Export
+./scripts/atlas-portable.ps1 -Action List
+./scripts/atlas-portable.ps1 -Action ShowKey
+~~~
+
+Export creates a consistent local snapshot, verifies it, copies that exact snapshot with a separate key, reads the entire second repository and verifies a full restore before publishing the generation. A failed copy stays under a unique partial name. Prior generations are preserved. The doctor and Atlas System & recovery page report the last verified portable copy when its receipt and repository are available. Run a fresh verification to check the payload again.
+
+**Store the 64-character key separately.** The first export generates it and protects the working copy with Windows DPAPI. ShowKey opens a masked local window. Save the key in a password manager or on paper away from both disks. Record the latest inventory ID from the export receipt independently and refresh that record after every successful export. A new Windows profile requires the portable key. Keep the original local repository password private.
+
+## Rehearse a primary outage
+
+Schedule downtime before stopping an active service. The drill requires free loopback ports 4318 and 5438. It initializes a temporary PostgreSQL cluster and fresh credentials, provisions the same limited roles as the launcher, verifies the selected generation, then shuts down and removes its own cluster. The origin database stays offline. Use the exact generation name from List and the current inventory ID recorded separately.
+
+~~~powershell
+./scripts/atlas-stop.ps1
+$generation = Read-Host 'Generation name'
+$inventory = Read-Host 'Current inventory ID'
+./scripts/atlas-portable.ps1 -Action Drill -Generation $generation -CurrentInventory $inventory -PromptForKey
+~~~
+
+An ordinary `-Action Verify` uses the running database service for a temporary restore. A drill without `-PromptForKey` uses the local protected key if available. Successful recovery with a saved key still requires the owner to check the separately stored key.
+
+## Replacement and rollback
+
+1. Prepare a fresh research workspace and checkout with the matching runtime and locked dependencies. Run `scripts/atlas-setup.ps1` and `scripts/atlas-start.ps1 -DatabaseOnly` to create fresh Windows-protected credentials and database roles. Keep the API stopped. Have the replacement administrator grant the recovery operator access to the copied encrypted directory if the previous Windows account owned it.
+2. Use the independent current inventory receipt, including when selecting an older generation. A new host cannot infer whether a later deletion occurred after the available inventory. Reconcile outstanding deletion requests from the operator record before reopening. If that information is missing, keep the recovered data offline.
+3. Run the command below. The restore verifies the database and objects, replays saved reports, invalidates sessions, verification tokens and desktop authorizations, and removes datasets absent from the current inventory. It drains object cleanup before returning the isolated database name and objects directory. The original dump and pre-reconciliation manifest are removed from the retained directory.
+
+~~~powershell
+./scripts/atlas-portable.ps1 -Action RecoverOffline -Generation $generation -CurrentInventory $inventory -PromptForKey
+~~~
+
+4. Review the retained database and objects as a pair while offline. For a replacement installation, take the API and worker offline, close database connections and preserve the existing database and object directory under unused rollback names. From the maintenance database rename the verified database to `xenolinguist_atlas` and place its verified objects directory at `data/atlas/objects` on the same volume. Recheck ownership and source rights, then start Atlas and verify an owner sign-in, original download, report and denial to a second owner. Reauthorize desktop connections individually. The operator controls this cutover.
+5. On failure keep traffic closed. Preserve the failed pair for inspection, reverse both renames to the prior matched pair and verify it before resuming. A failed rehearsal never promotes a database. Record the restoration date, generation and inventory IDs, remaining deletions and verification results privately.
+
+Create a new export after each deletion and before relying on new work. Review backups weekly. Retain at least the two newest independently verified generations during the pilot. Review older copies, including local snapshots, against the agreed deletion schedule. Retire an entire superseded portable generation only after explicit approval and a successful replacement drill. Local restic snapshots require their own reviewed forget and prune procedure. No automatic deletion runs. Separate disks in one enclosure can share a physical failure.
+
+The Atlas CI workflow transfers only disposable examples between separate runners. Its reproducible fixture key is public by design. The first job retires the source database. The second uses new roles and authentication credentials and checks both generations, two account sign-ins, cross-account denial, immutable file bytes, report replay, withdrawal of an older dataset and rejection of damaged input. [Workflow](../.github/workflows/atlas.yml) · [Rehearsal](../cloud/src/verify-portable.ts)
 
 ## Create and verify a snapshot
 
@@ -37,9 +82,7 @@ The test also rejected an incorrect repository password, blocked a changed prima
 
 The [normal backup command](verification/l9-atlas-primary-backup.json) separately restored the primary database, which intentionally contained no personal accounts or submissions. It recovered nineteen tables. A [second verification](verification/l9-atlas-primary-restore.json) restored that same encrypted snapshot again. Those empty-primary checks complement the populated two-account test.
 
-A new database in the current cluster and Windows account is the verified recovery boundary. A different PC or lost drive also needs an independent snapshot copy, a recoverable repository password and PostgreSQL role provisioning. A same-drive snapshot cannot survive loss of that drive. Add the independent copy and preserve its recovery key before storing irreplaceable submissions. The later D: storage decision remains open. No second drive was used during these tests.
-
-Deleting a dataset removes live access and queues its live objects for cleanup. Earlier encrypted snapshots retain their historical contents, including deleted evidence. This beta does not expire snapshots automatically. Define and test a retention/pruning policy, deletion handling after restore and portable key recovery before accepting other people's irreplaceable data. No snapshot was pruned during acceptance.
+The November tests exercised a new database in the existing cluster and Windows profile. The December 12 portable drill restored all nineteen primary tables from a separate physical disk into a fresh cluster with the original cluster offline. The primary had zero accounts and zero raw objects. The populated Windows rehearsal used disposable accounts and removed its source database before recovery. The older restore discarded one withdrawn dataset and retained two versions and one replayable report. The disk drill used the protected local copy of the portable key.
 
 ## Measured local performance
 
