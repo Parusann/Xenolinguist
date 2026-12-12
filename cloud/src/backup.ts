@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash, randomBytes, randomUUID } from 'node:crypto';
 import { spawn } from 'node:child_process';
 import { createReadStream } from 'node:fs';
-import { lstat, mkdir, open, readFile, realpath, rm, statfs } from 'node:fs/promises';
+import { lstat, mkdir, open, readFile, realpath, rm, statfs, unlink } from 'node:fs/promises';
 import path from 'node:path';
 import type { PoolClient } from 'pg';
 import type { AtlasConfig } from './config.js';
@@ -15,7 +15,8 @@ import type { ComparisonReport } from '../../shared/schemas/atlas-comparison.js'
 type Fingerprint = { rows: number; sha256: string };
 type Manifest = { version: 'atlas-snapshot-1'; id: string; createdAt: string; database: string; postgres: string;
   tables: Record<string, Fingerprint>; objects: { id: string; sha256: string; bytes: number }[]; dumpSha256: string };
-type Options = { password: string; directory?: string };
+export type BackupOptions = { password: string; directory?: string };
+type ReadOptions = BackupOptions & { portableRepository?: string };
 async function fileDigest(file: string) { const digest = createHash('sha256'); for await (const bytes of createReadStream(file)) digest.update(bytes); return digest.digest('hex'); }
 const uuid = /^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/u;
 
@@ -43,13 +44,15 @@ async function durable(file: string, bytes: Uint8Array) {
 }
 function toolEnvironment() {
   return Object.fromEntries(Object.entries(process.env).filter((entry): entry is [string, string] => typeof entry[1] === 'string' &&
-    !entry[0].startsWith('ATLAS_') && !['PGPASSWORD', 'RESTIC_PASSWORD'].includes(entry[0])));
+    !/^(ATLAS_|RESTIC_|PGPASSWORD$)/iu.test(entry[0])));
 }
-async function run(executable: string, args: string[], env: Record<string, string>, timeoutMs = 300000) {
+async function run(executable: string, args: string[], env: Record<string, string>, input?: string) {
   return new Promise<string>((resolve, reject) => {
-    const child = spawn(executable, args, { env, windowsHide: true, stdio: ['ignore', 'pipe', 'pipe'] });
+    const child = spawn(executable, args, { env, windowsHide: true, stdio: 'pipe' });
+    child.stdin.on('error', reject);
+    child.stdin.end(input);
     let output = '', error = '', oversized = false;
-    const timeout = setTimeout(() => child.kill(), timeoutMs);
+    const timeout = setTimeout(() => child.kill(), 300000);
     child.stdout.on('data', bytes => { if (output.length < 8 * 1024 * 1024) output += bytes.toString(); else { oversized = true; child.kill(); } });
     child.stderr.on('data', bytes => { error = (error + bytes.toString()).slice(-4096); });
     child.once('error', failure => { clearTimeout(timeout); reject(failure); });
@@ -77,30 +80,41 @@ async function tableFingerprints(client: PoolClient) {
   return result;
 }
 
-class RecoveryTools {
+export class RecoveryTools {
   readonly directory: string;
   readonly repository: string;
   readonly postgres: string;
   readonly restic: string;
   readonly env: Record<string, string>;
-  constructor(readonly config: AtlasConfig, options: Options) {
+  constructor(readonly config: AtlasConfig, readonly options: ReadOptions) {
     if (!config.adminDatabaseUrl || options.password.length < 32) throw new Error('Recovery requires the local setup connection and repository password');
     this.directory = path.resolve(options.directory ?? path.join(config.root, 'data/atlas-backups'));
-    this.repository = path.join(this.directory, 'repository');
+    this.repository = options.portableRepository ?? path.join(this.directory, 'repository');
     this.postgres = path.join(config.root, 'runtime/postgres/pgsql/bin');
-    this.restic = path.join(config.root, 'runtime/restic/restic.exe');
+    this.restic = path.join(config.root, 'runtime/restic', process.platform === 'win32' ? 'restic.exe' : 'restic');
     this.env = { ...toolEnvironment(), RESTIC_REPOSITORY: this.repository, RESTIC_PASSWORD: options.password,
       RESTIC_CACHE_DIR: path.join(config.root, 'cache/restic') };
   }
   async ready() {
-    await guarded(this.config, this.directory, true); await guarded(this.config, this.repository, true);
+    await guarded(this.config, this.directory, true);
+    if (this.options.portableRepository) {
+      if (path.basename(this.repository) !== 'repository' || await realpath(this.repository) !== this.repository ||
+          !(await lstat(this.repository)).isDirectory()) throw new Error('Invalid portable repository directory');
+    } else await guarded(this.config, this.repository, true);
     const version = await run(this.restic, ['version'], toolEnvironment());
     if (!version.startsWith('restic 0.19.1 ')) throw new Error('Recovery runtime differs from the pinned version');
   }
-  command(args: string[]) { return run(this.restic, args, this.env); }
+  command(args: string[], input?: string) { return run(this.restic, args, this.env, input); }
+  copyFrom(source: RecoveryTools, snapshot: string) {
+    return run(this.restic, ['copy', snapshot], { ...this.env, RESTIC_FROM_REPOSITORY: source.repository,
+      RESTIC_FROM_PASSWORD: source.env.RESTIC_PASSWORD });
+  }
+  pgTool(name: 'pg_dump' | 'pg_restore') {
+    return path.join(this.postgres, process.platform === 'win32' ? name + '.exe' : name);
+  }
 }
 
-export async function latestBackup(config: AtlasConfig, options: Options) {
+export async function latestBackup(config: AtlasConfig, options: BackupOptions) {
   const tools = new RecoveryTools(config, options); await tools.ready();
   // restic --latest groups by host AND path; our unique staging paths would return one result per backup.
   const snapshots: unknown = JSON.parse(await tools.command(['snapshots', '--json', '--tag', 'xenolinguist-atlas-1']));
@@ -116,7 +130,7 @@ export async function latestBackup(config: AtlasConfig, options: Options) {
   return candidates[0].id;
 }
 
-export async function createBackup(config: AtlasConfig, options: Options) {
+export async function createBackup(config: AtlasConfig, options: BackupOptions) {
   const tools = new RecoveryTools(config, options); await tools.ready();
   const pool = atlasPool(config.adminDatabaseUrl!, 1, 120000), client = await pool.connect();
   const stage = await guarded(config, path.join(tools.directory, 'stage-' + randomUUID()), true), stagedObjects = path.join(stage, 'objects');
@@ -133,7 +147,7 @@ export async function createBackup(config: AtlasConfig, options: Options) {
       const filesystem = await statfs(config.root), reserve = 20 * 1024 ** 3 + databaseBytes * 2 + objects.reduce((sum, object) => sum + object.bytes * 3, 0);
       if (filesystem.bavail * filesystem.bsize < reserve) throw new Error('Recovery staging would consume the reserved HDD headroom');
       const snapshot = (await client.query('SELECT pg_export_snapshot() AS id')).rows[0].id;
-      await run(path.join(tools.postgres, 'pg_dump.exe'), ['--format=custom', '--file=' + path.join(stage, 'atlas.dump'), '--snapshot=' + snapshot], postgresEnvironment(config.adminDatabaseUrl!));
+      await run(tools.pgTool('pg_dump'), ['--format=custom', '--file=' + path.join(stage, 'atlas.dump'), '--snapshot=' + snapshot], postgresEnvironment(config.adminDatabaseUrl!));
       const store = new ObjectStore(config.objects);
       for (const object of objects) { if (!uuid.test(object.id)) throw new Error('Invalid backup object identifier');
         await durable(path.join(stagedObjects, object.id + '.blob'), await store.read(object.id, object)); }
@@ -159,13 +173,15 @@ export async function createBackup(config: AtlasConfig, options: Options) {
   }
 }
 
-export async function verifyBackup(config: AtlasConfig, options: Options, snapshotId: string,
-  inspect?: (restored: AtlasConfig) => Promise<void>) {
+export async function verifyBackup(config: AtlasConfig, options: ReadOptions, snapshotId: string,
+  inspect?: (restored: AtlasConfig) => Promise<void>, retainOffline = false) {
   if (!/^[a-f0-9]{64}$/u.test(snapshotId)) throw new Error('Use an exact recovery snapshot identifier');
+  if (retainOffline && (!options.portableRepository || !inspect)) throw new Error('Retaining data requires a portable recovery review');
   const tools = new RecoveryTools(config, options); await tools.ready();
   const started = performance.now(), target = await guarded(config, path.join(tools.directory, 'restore-' + randomUUID()), true);
   const database = 'xeno_atlas_restore_' + randomBytes(6).toString('hex'), admin = atlasPool(config.adminDatabaseUrl!, 1, 120000);
   let restoredPool: ReturnType<typeof atlasPool> | undefined, appPool: ReturnType<typeof atlasPool> | undefined, created = false;
+  let retained = false;
   try {
     await tools.command(['check', '--read-data']);
     const listing = (await tools.command(['ls', '--json', snapshotId])).trim().split(/\r?\n/u).map(line => JSON.parse(line));
@@ -189,7 +205,7 @@ export async function verifyBackup(config: AtlasConfig, options: Options, snapsh
       ALTER ROLE atlas_worker IN DATABASE "${database}" SET search_path=atlas,pg_catalog;`);
     const restored: AtlasConfig = { ...config, objects, databaseUrl: databaseUrl(config.databaseUrl, database),
       authDatabaseUrl: databaseUrl(config.authDatabaseUrl, database), workerDatabaseUrl: databaseUrl(config.workerDatabaseUrl, database), adminDatabaseUrl: databaseUrl(config.adminDatabaseUrl!, database) };
-    await run(path.join(tools.postgres, 'pg_restore.exe'), ['--exit-on-error', '--dbname=' + database, path.join(target, 'atlas.dump')], postgresEnvironment(restored.adminDatabaseUrl!));
+    await run(tools.pgTool('pg_restore'), ['--exit-on-error', '--dbname=' + database, path.join(target, 'atlas.dump')], postgresEnvironment(restored.adminDatabaseUrl!));
     restoredPool = atlasPool(restored.adminDatabaseUrl!, 1, 120000); const client = await restoredPool.connect();
     try { await client.query('BEGIN READ ONLY'); assert.deepEqual(await tableFingerprints(client), manifest.tables, 'Restored table contents differ'); await client.query('COMMIT'); }
     finally { client.release(); }
@@ -214,12 +230,19 @@ export async function verifyBackup(config: AtlasConfig, options: Options, snapsh
       assert.deepEqual(normalize(actual), normalize(saved), 'Restored comparison does not replay'); replayed++;
     }
     if (inspect) await inspect(restored);
+    if (retainOffline) {
+      // The original dump can include data excluded during the offline review.
+      await unlink(path.join(target, 'atlas.dump'));
+      await unlink(path.join(target, 'manifest.json'));
+      retained = true;
+    }
     return { snapshotId, verifiedAt: new Date().toISOString(), tables: Object.keys(manifest.tables).length, objects: manifest.objects.length,
+      ...(retained ? { offline: { database, objects } } : {}),
       ownerScopes: owners.length, replayedReports: replayed, restoredAccounts: manifest.tables['auth.user']?.rows ?? 0,
       sourceDatabase: manifest.database, restoreMs: performance.now() - started, passed: true };
   } finally {
     await appPool?.end(); await restoredPool?.end();
-    if (created) await dropDisposableDatabase(admin, database);
-    await admin.end(); await removeTemporary(config, tools.directory, target);
+    try { if (created && !retained) await dropDisposableDatabase(admin, database); }
+    finally { await admin.end(); if (!retained) await removeTemporary(config, tools.directory, target); }
   }
 }
