@@ -71,4 +71,5 @@ evaluation/fixtures/selector-v1/*.json* text eol=lf
 evaluation/fixtures/selector-v1/upstream/*.zip binary
 docs/verification/r3-selector/*.json* text eol=lf
 docs/verification/r3-selector/*.gz binary
+docs/verification/r5-observation/*.json* text eol=lf
 cloud/prepare-recovery-ci.sh text eol=lf

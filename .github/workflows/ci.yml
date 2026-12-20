@@ -39,6 +39,9 @@ jobs:
       - run: python evaluation/src/selector/fixture.py --verify
       - run: npm run evaluate:selector
       - run: python evaluation/src/selector/audit.py
+      - run: npm run evaluate:observation
+      - run: python evaluation/src/reflex/audit_observation.py
+      - run: python evaluation/src/reflex/audit_limits.py
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e:run
       - run: npm run test:public

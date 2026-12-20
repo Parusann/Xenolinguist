@@ -39,6 +39,7 @@
     "evaluate:abstention": "tsx evaluation/src/decipherment/r1-report.ts verify docs/verification/r1-abstention",
     "evaluate:reflex": "tsx evaluation/src/reflex/verify.ts",
     "evaluate:selector": "npm test -w server -- ../evaluation/src/selector/policy.test.ts && tsx evaluation/src/selector/report.ts verify",
+    "evaluate:observation": "tsx evaluation/src/reflex/run-observation.ts verify && tsx evaluation/src/reflex/observation-limits.ts verify",
     "evaluate:ci": "tsx evaluation/src/runner.ts evaluation/configs/ci.json",
     "evaluate:full": "tsx evaluation/src/runner.ts evaluation/configs/baseline.json",
     "evaluate:verify": "tsx evaluation/src/verify.ts",

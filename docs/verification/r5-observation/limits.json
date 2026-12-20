@@ -1,0 +1,891 @@
+[
+  {
+    "id": "74782b5e9faa2de93c23",
+    "pairs": 136,
+    "hits": 136,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "b76a6ef31bec5b1054cc",
+    "pairs": 105,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "2812d3fba0f914ce722e",
+    "pairs": 105,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "860be3034678fa7acdf6",
+    "pairs": 120,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "815653e85555a160385e",
+    "pairs": 55,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "4ff64910356e00ff44ce",
+    "pairs": 210,
+    "hits": 210,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "f893db3e26c48400deb4",
+    "pairs": 105,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "7b832eae2fb189a99883",
+    "pairs": 120,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "edabc1345f2e49319914",
+    "pairs": 91,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "09a357181cfe62b460f2",
+    "pairs": 210,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "daa48033565bfbaf4f93",
+    "pairs": 120,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "22e440636d3f00796c72",
+    "pairs": 210,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "507aaf459b44a5a04597",
+    "pairs": 78,
+    "hits": 47,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "a2155987293f20c7a986",
+    "pairs": 55,
+    "hits": 1,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "5445843a4c13f69e9d31",
+    "pairs": 105,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "691ca00cc8b186f8b81b",
+    "pairs": 105,
+    "hits": 105,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "170cbf11e9fd72a31669",
+    "pairs": 91,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "7365d1f9bcb8575a1154",
+    "pairs": 105,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "c50cb095996e6a026987",
+    "pairs": 78,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "4f27976643827d683eec",
+    "pairs": 91,
+    "hits": 0,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "d767cf984b03b41ed595",
+    "pairs": 105,
+    "hits": 105,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "f7ccf7c5b065bbc4c299",
+    "pairs": 105,
+    "hits": 105,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "30354c164407a536bef1",
+    "pairs": 120,
+    "hits": 120,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "ac964e7d97ebacb203e1",
+    "pairs": 91,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "61fe9303908c51d800ce",
+    "pairs": 136,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "98e1ed02d4a79a3b4d8f",
+    "pairs": 136,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "200abb48ce411f5c97ce",
+    "pairs": 136,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "455c4ed7823cefa7da79",
+    "pairs": 78,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "f0b852659a1ea61557b3",
+    "pairs": 36,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "af76aaec42fd1a991b55",
+    "pairs": 210,
+    "hits": 210,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "b2d3f3d3d80a8af39682",
+    "pairs": 136,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "93396c33faae46ebf3c6",
+    "pairs": 105,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "32f129be385dc800cc1d",
+    "pairs": 91,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "1a53ff55075349cc5d03",
+    "pairs": 55,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "c1e40699b269b7c46124",
+    "pairs": 78,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "ecf160e19dd16f36565f",
+    "pairs": 66,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "7c67b9608659034bde46",
+    "pairs": 55,
+    "hits": 1,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "1a65bcd55aabfd78ea7c",
+    "pairs": 55,
+    "hits": 1,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "af0cfec64f2ef6bf7bfc",
+    "pairs": 105,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "d1629693068d8edbf02e",
+    "pairs": 36,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "57367052640a9451338a",
+    "pairs": 210,
+    "hits": 196,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "2c3246ed3f1d26bcc0ad",
+    "pairs": 91,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "f19fd227f40b88c9e244",
+    "pairs": 210,
+    "hits": 199,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "0c61bbeef92adb17133c",
+    "pairs": 105,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "685a1491e0ca5dedae97",
+    "pairs": 105,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "6ba9934d9cff78023454",
+    "pairs": 136,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "8a19868183a09a40484f",
+    "pairs": 210,
+    "hits": 199,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "464526ddd353c5e055ff",
+    "pairs": 66,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "d88a42919d48f33e056e",
+    "pairs": 78,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "6e4a2fe013c7fe95f614",
+    "pairs": 120,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "22dd09259c42d5fbf94b",
+    "pairs": 105,
+    "hits": 32,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "6d557f36815417ed625b",
+    "pairs": 136,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "b773ab376757686604f6",
+    "pairs": 66,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "a576ca11c0f40d6ca688",
+    "pairs": 55,
+    "hits": 2,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "2e2e96b8f4c2b3e81ed4",
+    "pairs": 28,
+    "hits": 8,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "76907a568e5dd26dc423",
+    "pairs": 78,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "d26ce8921ef0e2b29950",
+    "pairs": 36,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "2f5785f9c6b12b3ddcd6",
+    "pairs": 210,
+    "hits": 195,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "aa7afd5c61a5266c7512",
+    "pairs": 45,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "8cbc2f4965e70c111313",
+    "pairs": 66,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "ba375d067f0d73610994",
+    "pairs": 105,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "4f8a550fb8fc652603ed",
+    "pairs": 78,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "8dc69ac602db796daab6",
+    "pairs": 66,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "bd53b715fb02dc04d015",
+    "pairs": 66,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "6de01f4378e0bc2f8692",
+    "pairs": 136,
+    "hits": 45,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "8f5f6da63915ad96b266",
+    "pairs": 66,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "5ede55a7836cbc6d9405",
+    "pairs": 78,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "8c6194a26e2d9d341eae",
+    "pairs": 136,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "7b6c7e7aab25611157bb",
+    "pairs": 78,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "75be5c1776b369230cd1",
+    "pairs": 120,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "a3fa21139e4341ed4ace",
+    "pairs": 120,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "f8b74eb28a2c5a0e042b",
+    "pairs": 55,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "a666c369bc8799fa0d85",
+    "pairs": 136,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "f3a30e4051b99a68ff53",
+    "pairs": 136,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "a4373a5f6ef1a2e4afb8",
+    "pairs": 91,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "0666ad8ecf4d175ebc3b",
+    "pairs": 105,
+    "hits": 105,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "a8c45aeb7da0b241b581",
+    "pairs": 120,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "9a4ec1767ab9cbf6ee02",
+    "pairs": 136,
+    "hits": 136,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "a736d9a418cbcba5e37c",
+    "pairs": 105,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "32c1a3b7c523eca0a46e",
+    "pairs": 66,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "85d98ac82ad9570f9366",
+    "pairs": 28,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "62885127cc4f8d131cc9",
+    "pairs": 55,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "7049eb460b919026d021",
+    "pairs": 91,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "0571d1fea7a50fcd0752",
+    "pairs": 105,
+    "hits": 105,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "c119884dd6f13472c898",
+    "pairs": 136,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "642fa52732b5175d011c",
+    "pairs": 105,
+    "hits": 0,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "ca27e2cc403d66a89e57",
+    "pairs": 78,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "d7d1a20ebda600f9f70b",
+    "pairs": 66,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "7c0a2f4100984a107401",
+    "pairs": 120,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "2a9e826a6562aea777e3",
+    "pairs": 210,
+    "hits": 185,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "04d4da0fc4c3204c26e2",
+    "pairs": 91,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "6f87ab17e132bd734e86",
+    "pairs": 36,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "64e75b8110bc36380b34",
+    "pairs": 78,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "7de9bb77cb703615f4d4",
+    "pairs": 91,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "dfe9f55f9f8029684295",
+    "pairs": 120,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "ae45a6ed0f75e28661d1",
+    "pairs": 55,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "12f23cc94ee8aaa902d9",
+    "pairs": 136,
+    "hits": 136,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "d8bb9258076b0c21b63b",
+    "pairs": 120,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "5052e9f7c27498e596df",
+    "pairs": 66,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "5ebce1e662e9ad2e503a",
+    "pairs": 136,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "b1da79283542ab6989c5",
+    "pairs": 91,
+    "hits": 0,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "871e8b49d644b40d99ff",
+    "pairs": 210,
+    "hits": 190,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "2db50d4add7606957afa",
+    "pairs": 66,
+    "hits": 9,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "21eccff6d60b8662b251",
+    "pairs": 120,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "130a7a018d1a2ed4c93f",
+    "pairs": 105,
+    "hits": 0,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "ddd4328174eaec640202",
+    "pairs": 55,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "0688b19eca9aa580b78a",
+    "pairs": 78,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "2580bd881aaa780f67ae",
+    "pairs": 105,
+    "hits": 94,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "69c807cc1ac34dc09d78",
+    "pairs": 105,
+    "hits": 105,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "955334cf5d8a016dc050",
+    "pairs": 210,
+    "hits": 195,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "38bbf34b1eeb8fed32dd",
+    "pairs": 105,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "28bad66209aa07d10249",
+    "pairs": 91,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "e4eff2cd970e677df2fc",
+    "pairs": 136,
+    "hits": 42,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "e308ebcf45bbd4e379ee",
+    "pairs": 36,
+    "hits": 1,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "470ae2025034323c7d7e",
+    "pairs": 136,
+    "hits": 42,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "665e413a21ae6b74db28",
+    "pairs": 210,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "a36dca9536f0b7a33e1b",
+    "pairs": 78,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "1106d08b7f9da4d3a605",
+    "pairs": 36,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  },
+  {
+    "id": "bf4ea342a4771c02ecaa",
+    "pairs": 66,
+    "hits": 1,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "acac09e051a116f67bcf",
+    "pairs": 105,
+    "hits": 105,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "d820e2fc15171647cc84",
+    "pairs": 78,
+    "hits": 0,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "c16b6a6e89f7b31dc480",
+    "pairs": 136,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "ddf672f4ebecf702a554",
+    "pairs": 55,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "47bf3aa0df1fb7794ffc",
+    "pairs": 136,
+    "hits": 136,
+    "possible": true,
+    "supported": true
+  },
+  {
+    "id": "5927378b50fa408ee02c",
+    "pairs": 105,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "cdbc4a0ba2c75d08cba6",
+    "pairs": 136,
+    "hits": 0,
+    "possible": true,
+    "supported": false
+  },
+  {
+    "id": "011161d18abed761e617",
+    "pairs": 36,
+    "hits": 0,
+    "possible": false,
+    "supported": false
+  }
+]
