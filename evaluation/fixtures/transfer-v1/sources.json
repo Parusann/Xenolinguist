@@ -1,0 +1,92 @@
+{
+  "turkic": {
+    "repository": "lexibank/savelyevturkic",
+    "revision": "4a540590580f0981d1c5679668cd08578f856de2",
+    "release": "v2.1",
+    "license": "CC-BY-4.0",
+    "archiveSha256": "2b55d563421917e40fdd30787512c9bd3e6c702eb4fb8d9364d295b80d138f1b",
+    "files": {
+      "cldf/cldf-metadata.json": {
+        "gitBlob": "74041b998253273df21325ff0bd382166d91510f",
+        "sha256": "13974fc271f382dc26e10a9194180b26a8e8e5db4122415f62b844ef9e8af3b5"
+      },
+      "cldf/cognates.csv": {
+        "gitBlob": "975a1b8c6f5c941d6525d31e14ec5f5e8ad324b6",
+        "sha256": "5db3b459f38c79cf84f8cf1ecb9c263b90a646abab67ec571e809cc04be20b46"
+      },
+      "cldf/forms.csv": {
+        "gitBlob": "a6a672d40bb0cd14fbe7b22ed53d5f1a7017139f",
+        "sha256": "eb86f50123fa0e0062c294434638c209f2ad15df6af0ddeccd7bb4d90b789fea"
+      },
+      "cldf/languages.csv": {
+        "gitBlob": "fde0e944680b0c1aa7c332fd808d9265a543da44",
+        "sha256": "9224c045c86b335a6a87d402ca5b1edd47cfa6f984d6f733a09840c99151883e"
+      },
+      "cldf/parameters.csv": {
+        "gitBlob": "fb78735cd282cca811ea32625ad53650f404c550",
+        "sha256": "19408ab6ecda42f68cca156cbfdf979bf3d2740d451010893c2a5aae39ad464d"
+      },
+      "cldf/sources.bib": {
+        "gitBlob": "0bed066e68342ea877df0ad1f282d6a0fff8b6f3",
+        "sha256": "a771c6357d375da95a8138b291cebbcff2a34c960778b6f458683a818177d675"
+      },
+      "CONTRIBUTORS.md": {
+        "gitBlob": "2de7e5d5ff2973a00afdbc03d99a3f0f8da63edd",
+        "sha256": "55bb30303c7eb9127ae181f600d70cdc390bcb55ea157e57421c091999f224a5"
+      },
+      "LICENSE": {
+        "gitBlob": "2fb94156cd39cad415432aeb1ac5b38d5cb53e1e",
+        "sha256": "945fbcb37deca05bccd7c3ca0e261679f1f5373515504fdbad68f6f3cf6f49b9"
+      },
+      "README.md": {
+        "gitBlob": "6fe6e186c66770829b0e42a11bb8b59c8e68748b",
+        "sha256": "7a9542f7a92e634bb5599529e4fde1bc56c066d2c4d26398533c6e8c08a8017a"
+      }
+    }
+  },
+  "tungusic": {
+    "repository": "lexibank/oskolskayatungusic",
+    "revision": "f8a4d051e1284dcc6238e4a312286671fb7f43e9",
+    "release": "v1.1",
+    "license": "CC-BY-4.0",
+    "archiveSha256": "03d3b1fb869d77a4ceff013a944c2993bacc366aa4b7afb60db065e6f9a397e4",
+    "files": {
+      "cldf/cldf-metadata.json": {
+        "gitBlob": "817cb7bbac8dc2e969bd2e464f932865c6cae6a6",
+        "sha256": "ac07220c25e80c8e72640b4843813e575feb2fa9a9e6ad9ac60dcc5fc0c92eaa"
+      },
+      "cldf/cognates.csv": {
+        "gitBlob": "42797c5a6b63fa07588508cab8249e05cb58f51c",
+        "sha256": "752d608d84aba4618ad3cdb6277b270dd003e7d3844855ac030c5a78b5c29c26"
+      },
+      "cldf/forms.csv": {
+        "gitBlob": "538a54f19b4e35545607d6a60b75ddbbb7534061",
+        "sha256": "79510f03c1a238707a02673377b312586fcc723144e825c1911df0b7e04d9cd6"
+      },
+      "cldf/languages.csv": {
+        "gitBlob": "8e90c13f4250237b123010432a9c26f19469dc33",
+        "sha256": "396cbb1fb2dac930eb64811e5535630403656b3f033455af0625375dc26d98bc"
+      },
+      "cldf/parameters.csv": {
+        "gitBlob": "6fa5efe2d072e1aaefbf98ec6e10ff8a05f52d4a",
+        "sha256": "9a030109986770d902798f57eeca68b628c1cfbd610156a54448a55a94598db7"
+      },
+      "cldf/sources.bib": {
+        "gitBlob": "3b0d2da2740763f62e3167102205153967271f74",
+        "sha256": "58cd994369b3a4292a5cff00fbc4c6f002a80a46bd678bb9652c7557093e6834"
+      },
+      "CONTRIBUTORS.md": {
+        "gitBlob": "9871280ca42078d659a24f03363a319e7943591b",
+        "sha256": "497dd1ca7532a5638a722d2b042472d21428de3047fc66b91ffa2b3c985fd2b8"
+      },
+      "LICENSE": {
+        "gitBlob": "2fb94156cd39cad415432aeb1ac5b38d5cb53e1e",
+        "sha256": "945fbcb37deca05bccd7c3ca0e261679f1f5373515504fdbad68f6f3cf6f49b9"
+      },
+      "README.md": {
+        "gitBlob": "9839652f1b7de198a97e424cfe5fd376d7a18410",
+        "sha256": "0b424eaf69d4d527e2fc83df3f0484a16332910b0a1b3d3d0e367903bcbcf685"
+      }
+    }
+  }
+}
