@@ -41,6 +41,7 @@
     "evaluate:selector": "npm test -w server -- ../evaluation/src/selector/policy.test.ts && tsx evaluation/src/selector/report.ts verify",
     "evaluate:observation": "tsx evaluation/src/reflex/run-observation.ts verify && tsx evaluation/src/reflex/observation-limits.ts verify",
     "evaluate:transfer": "tsx evaluation/src/transfer/development.ts && tsx evaluation/src/transfer/run.ts verify",
+    "evaluate:position": "tsx evaluation/src/position/run.ts verify",
     "evaluate:ci": "tsx evaluation/src/runner.ts evaluation/configs/ci.json",
     "evaluate:full": "tsx evaluation/src/runner.ts evaluation/configs/baseline.json",
     "evaluate:verify": "tsx evaluation/src/verify.ts",
