@@ -75,4 +75,7 @@ docs/verification/r5-observation/*.json* text eol=lf
 evaluation/fixtures/transfer-v1/*.json* text eol=lf
 evaluation/fixtures/transfer-v1/upstream/*.zip binary
 docs/verification/r8-transfer/*.json* text eol=lf
+evaluation/fixtures/position-v1/*.json* text eol=lf
+evaluation/fixtures/position-v1/upstream/*.zip binary
+docs/verification/r10-position/*.json* text eol=lf
 cloud/prepare-recovery-ci.sh text eol=lf

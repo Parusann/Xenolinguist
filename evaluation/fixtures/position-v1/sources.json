@@ -1,0 +1,92 @@
+{
+  "alor": {
+    "repository": "lexibank/robinsonap",
+    "revision": "a7bb8de6aed4730a126318eabd3b9ea720eaec47",
+    "release": "v4.1",
+    "license": "CC-BY-4.0",
+    "archiveSha256": "6d890d42ef9947a077798749aa6c7ac08be115aedc27e04b595dce7eab58fe11",
+    "files": {
+      "cldf/cldf-metadata.json": {
+        "gitBlob": "644315f919580bfc5cf164c73e4f1394073210d9",
+        "sha256": "cec45ce9157b9de2e912cfeea470b404829f3d24b0acb2da96034f851adae382"
+      },
+      "cldf/cognates.csv": {
+        "gitBlob": "29c9d7ae8c3a58554762268b92edf563f48143d3",
+        "sha256": "318a1888dcac11f562e5c9e1584657592d0d20ff3ad09f701ef8c3716d5746fc"
+      },
+      "cldf/forms.csv": {
+        "gitBlob": "c35e18602f9098ec1702e709725c11c3578ffa94",
+        "sha256": "11afa74181178d8a76ad1812441ab9f7084c11fa74abf686e8b82e2be4170438"
+      },
+      "cldf/languages.csv": {
+        "gitBlob": "13898b3667f0ee7fec628f12b6aa5ce900decb82",
+        "sha256": "2b0f973e000d9d5ff58a8a2a25baa7e94df80d694832ad904dc48ffdee15cec5"
+      },
+      "cldf/parameters.csv": {
+        "gitBlob": "5bda6fe88df74ee431a3696db0b4e55c8f8b6f77",
+        "sha256": "45ae71762110bc85d9737697fc2409af7331574a74a7133e74d893f93581c84f"
+      },
+      "cldf/sources.bib": {
+        "gitBlob": "6e4f1fef2149486db4eb81b6aefabc749d870227",
+        "sha256": "cd92e8f64ec69ac811b63e17dbc0bce09e7d8daf25ba92c5c2e435d528be376b"
+      },
+      "CONTRIBUTORS.md": {
+        "gitBlob": "2a189b6743065be78daf019bfae09d48c84e19fe",
+        "sha256": "df2581a8656a31b63d21c4f8081caf39acb4122ea4ca0944349b573378f086db"
+      },
+      "LICENSE": {
+        "gitBlob": "2fb94156cd39cad415432aeb1ac5b38d5cb53e1e",
+        "sha256": "945fbcb37deca05bccd7c3ca0e261679f1f5373515504fdbad68f6f3cf6f49b9"
+      },
+      "README.md": {
+        "gitBlob": "5039e5ad0d2f8727615c3d360f8110a954ed57e0",
+        "sha256": "0b30ab77ef7a9eff50599c10ab74761a17c9f639e19999f9e567399bb100f8ef"
+      }
+    }
+  },
+  "pama": {
+    "repository": "lexibank/bowernpny",
+    "revision": "0641c6a23e908e4a34eee834e0903e78d4781048",
+    "release": "v4.1",
+    "license": "CC-BY-4.0",
+    "archiveSha256": "abd14e84a4c195203af3773b4ff101aebbad90706c89ef5d7354bb510ba94c24",
+    "files": {
+      "cldf/cldf-metadata.json": {
+        "gitBlob": "59072fd16d03f99a2fb813936ff70bb1dac61137",
+        "sha256": "555ebf6279826fea3547feead1c5aafda7c09ca91f93dc264919ce653996510b"
+      },
+      "cldf/cognates.csv": {
+        "gitBlob": "ca636f4e6c685eeb4ed9e1a5241d1936298fa4af",
+        "sha256": "ebc3e7dc91e0a859d9400ffae65834adcb8a44b05d904b016e09134d78773905"
+      },
+      "cldf/forms.csv": {
+        "gitBlob": "967dcd29b6231ca6827213dde0497a2830c2b9e9",
+        "sha256": "4a2d32c7af6e11e434f6fc9812d01eb70d964c0de538081752ba63fb39617224"
+      },
+      "cldf/languages.csv": {
+        "gitBlob": "b0e1faa9069d56377e768da722a37762aaec6dac",
+        "sha256": "3655a6e088415912fd8ee7f29cee34d73b44dcd91d11cce3f78538949be9e841"
+      },
+      "cldf/parameters.csv": {
+        "gitBlob": "0e1849ff5f9fd8312db92c49f3393e2f4d4db9f4",
+        "sha256": "db39f4872109b01797f18240a7b7aad57c19a43b49d440cdcc201481dc583dd1"
+      },
+      "cldf/sources.bib": {
+        "gitBlob": "6d1d11b5000cc29890855598eaa3d93ca78de727",
+        "sha256": "06c2544437871ba76c1892744b484da767133888f6903f4071ab9359da3c752d"
+      },
+      "CONTRIBUTORS.md": {
+        "gitBlob": "26d94c0b9d018380ba587e4972e08d83bd19c248",
+        "sha256": "40d7befaf9cc5f7234ad0e0d1101f03f72c0620263d3e9082696ba06e1452453"
+      },
+      "LICENSE": {
+        "gitBlob": "2fb94156cd39cad415432aeb1ac5b38d5cb53e1e",
+        "sha256": "945fbcb37deca05bccd7c3ca0e261679f1f5373515504fdbad68f6f3cf6f49b9"
+      },
+      "README.md": {
+        "gitBlob": "842cdbc382bdd9bc7216b9049a1f9eef7deac7a3",
+        "sha256": "af41005da2abe3712b452ea24adfb3f812d8d336557e9c3b07ed3393b753b416"
+      }
+    }
+  }
+}

@@ -28,7 +28,8 @@ function lookup(source: string[], anchors: Anchor[]): Decision {
   return matches.every(a => equal(a.target, matches[0].target)) ? emit(matches[0].target) : abstain('conflicting matching anchors');
 }
 
-function plurality(source: string[], alignments: Alignment[]): Decision {
+/** Preserve deletion positions for per-token comparisons. A whole-case null is a tie. */
+export function pluralityPositions(source: string[], alignments: Alignment[]): (string | null)[] | null {
   const counts = new Map<string, Map<string | null, number>>();
   for (const alignment of alignments) {
     const seen = new Set<string>();
@@ -42,16 +43,22 @@ function plurality(source: string[], alignments: Alignment[]): Decision {
       counts.set(step.source, targets);
     }
   }
-  const result: string[] = [];
+  const result: (string | null)[] = [];
   for (const token of source) {
     const votes = counts.get(token);
     if (!votes) { result.push(token); continue; }
     const best = Math.max(...votes.values());
     const winners = [...votes.keys()].filter(k => votes.get(k) === best);
-    if (winners.length > 1 && !winners.includes(token)) return abstain('unresolved correspondence tie');
-    const to = winners.length === 1 ? winners[0] : token;
-    if (to !== null) result.push(to);
+    if (winners.length > 1 && !winners.includes(token)) return null;
+    result.push(winners.length === 1 ? winners[0] : token);
   }
+  return result;
+}
+
+function plurality(source: string[], alignments: Alignment[]): Decision {
+  const positions = pluralityPositions(source, alignments);
+  if (!positions) return abstain('unresolved correspondence tie');
+  const result = positions.filter((t): t is string => t !== null);
   return result.length ? emit(result) : abstain('empty mapped form');
 }
 
