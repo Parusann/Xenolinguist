@@ -1,0 +1,471 @@
+{
+  "inputs": "6d75f20a7c0fc5ff7b5723a4a1df31ccda35e423594d208e6f06b9886fbb98e3",
+  "gold": "346fef457f4ddd6a33c2aec53d4154d70bd2d78c3fa486b9db87f10466d4ff5a",
+  "predictions": "b4c5f9ccb9cf4d95d6d00f19a8df45f0290ea2546056f9a2cb53a89fdd733b70",
+  "overall": {
+    "related": {
+      "cases": 126,
+      "concepts": 44,
+      "divergent": 24,
+      "newConcepts": 0,
+      "copy": {
+        "exact": 57,
+        "wrong": 69,
+        "abstained": 0,
+        "edits": 182,
+        "positions": {
+          "supported": 603,
+          "ambiguous": 24,
+          "contradicted": 141
+        },
+        "changes": {
+          "supported": 0,
+          "ambiguous": 0,
+          "contradicted": 0
+        },
+        "repeated": {
+          "supported": 280,
+          "ambiguous": 19,
+          "contradicted": 58
+        }
+      },
+      "alignment": {
+        "exact": 59,
+        "wrong": 63,
+        "abstained": 4,
+        "edits": 168,
+        "positions": {
+          "supported": 589,
+          "ambiguous": 32,
+          "contradicted": 125
+        },
+        "changes": {
+          "supported": 7,
+          "ambiguous": 8,
+          "contradicted": 22
+        },
+        "repeated": {
+          "supported": 268,
+          "ambiguous": 24,
+          "contradicted": 56
+        }
+      },
+      "context": {
+        "exact": 57,
+        "wrong": 69,
+        "abstained": 0,
+        "edits": 182,
+        "positions": {
+          "supported": 603,
+          "ambiguous": 24,
+          "contradicted": 141
+        },
+        "changes": {
+          "supported": 0,
+          "ambiguous": 0,
+          "contradicted": 0
+        },
+        "repeated": {
+          "supported": 280,
+          "ambiguous": 19,
+          "contradicted": 58
+        }
+      }
+    },
+    "selected": {
+      "cases": 0,
+      "concepts": 0,
+      "divergent": 0,
+      "newConcepts": 0,
+      "copy": {
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 0,
+        "edits": 0,
+        "positions": {
+          "supported": 0,
+          "ambiguous": 0,
+          "contradicted": 0
+        },
+        "changes": {
+          "supported": 0,
+          "ambiguous": 0,
+          "contradicted": 0
+        },
+        "repeated": {
+          "supported": 0,
+          "ambiguous": 0,
+          "contradicted": 0
+        }
+      },
+      "alignment": {
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 0,
+        "edits": 0,
+        "positions": {
+          "supported": 0,
+          "ambiguous": 0,
+          "contradicted": 0
+        },
+        "changes": {
+          "supported": 0,
+          "ambiguous": 0,
+          "contradicted": 0
+        },
+        "repeated": {
+          "supported": 0,
+          "ambiguous": 0,
+          "contradicted": 0
+        }
+      },
+      "context": {
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 0,
+        "edits": 0,
+        "positions": {
+          "supported": 0,
+          "ambiguous": 0,
+          "contradicted": 0
+        },
+        "changes": {
+          "supported": 0,
+          "ambiguous": 0,
+          "contradicted": 0
+        },
+        "repeated": {
+          "supported": 0,
+          "ambiguous": 0,
+          "contradicted": 0
+        }
+      }
+    },
+    "rotated": {
+      "cases": 126,
+      "copy": 0,
+      "alignment": 28,
+      "context": 4
+    },
+    "cross": {
+      "cases": 121,
+      "copy": 0,
+      "alignment": 28,
+      "context": 1
+    }
+  },
+  "families": {
+    "Pama-Nyungan": {
+      "related": {
+        "cases": 91,
+        "concepts": 25,
+        "divergent": 10,
+        "newConcepts": 0,
+        "copy": {
+          "exact": 56,
+          "wrong": 35,
+          "abstained": 0,
+          "edits": 94,
+          "positions": {
+            "supported": 519,
+            "ambiguous": 9,
+            "contradicted": 75
+          },
+          "changes": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "repeated": {
+            "supported": 246,
+            "ambiguous": 6,
+            "contradicted": 22
+          }
+        },
+        "alignment": {
+          "exact": 57,
+          "wrong": 33,
+          "abstained": 1,
+          "edits": 93,
+          "positions": {
+            "supported": 512,
+            "ambiguous": 10,
+            "contradicted": 74
+          },
+          "changes": {
+            "supported": 6,
+            "ambiguous": 1,
+            "contradicted": 15
+          },
+          "repeated": {
+            "supported": 239,
+            "ambiguous": 6,
+            "contradicted": 26
+          }
+        },
+        "context": {
+          "exact": 56,
+          "wrong": 35,
+          "abstained": 0,
+          "edits": 94,
+          "positions": {
+            "supported": 519,
+            "ambiguous": 9,
+            "contradicted": 75
+          },
+          "changes": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "repeated": {
+            "supported": 246,
+            "ambiguous": 6,
+            "contradicted": 22
+          }
+        }
+      },
+      "selected": {
+        "cases": 0,
+        "concepts": 0,
+        "divergent": 0,
+        "newConcepts": 0,
+        "copy": {
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "edits": 0,
+          "positions": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "changes": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "repeated": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          }
+        },
+        "alignment": {
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "edits": 0,
+          "positions": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "changes": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "repeated": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          }
+        },
+        "context": {
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "edits": 0,
+          "positions": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "changes": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "repeated": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          }
+        }
+      },
+      "rotated": {
+        "cases": 91,
+        "copy": 0,
+        "alignment": 19,
+        "context": 3
+      },
+      "cross": {
+        "cases": 86,
+        "copy": 0,
+        "alignment": 20,
+        "context": 1
+      }
+    },
+    "Timor-Alor-Pantar": {
+      "related": {
+        "cases": 35,
+        "concepts": 21,
+        "divergent": 14,
+        "newConcepts": 0,
+        "copy": {
+          "exact": 1,
+          "wrong": 34,
+          "abstained": 0,
+          "edits": 88,
+          "positions": {
+            "supported": 84,
+            "ambiguous": 15,
+            "contradicted": 66
+          },
+          "changes": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "repeated": {
+            "supported": 34,
+            "ambiguous": 13,
+            "contradicted": 36
+          }
+        },
+        "alignment": {
+          "exact": 2,
+          "wrong": 30,
+          "abstained": 3,
+          "edits": 75,
+          "positions": {
+            "supported": 77,
+            "ambiguous": 22,
+            "contradicted": 51
+          },
+          "changes": {
+            "supported": 1,
+            "ambiguous": 7,
+            "contradicted": 7
+          },
+          "repeated": {
+            "supported": 29,
+            "ambiguous": 18,
+            "contradicted": 30
+          }
+        },
+        "context": {
+          "exact": 1,
+          "wrong": 34,
+          "abstained": 0,
+          "edits": 88,
+          "positions": {
+            "supported": 84,
+            "ambiguous": 15,
+            "contradicted": 66
+          },
+          "changes": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "repeated": {
+            "supported": 34,
+            "ambiguous": 13,
+            "contradicted": 36
+          }
+        }
+      },
+      "selected": {
+        "cases": 0,
+        "concepts": 0,
+        "divergent": 0,
+        "newConcepts": 0,
+        "copy": {
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "edits": 0,
+          "positions": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "changes": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "repeated": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          }
+        },
+        "alignment": {
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "edits": 0,
+          "positions": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "changes": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "repeated": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          }
+        },
+        "context": {
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "edits": 0,
+          "positions": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "changes": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          },
+          "repeated": {
+            "supported": 0,
+            "ambiguous": 0,
+            "contradicted": 0
+          }
+        }
+      },
+      "rotated": {
+        "cases": 35,
+        "copy": 0,
+        "alignment": 9,
+        "context": 1
+      },
+      "cross": {
+        "cases": 35,
+        "copy": 0,
+        "alignment": 8,
+        "context": 0
+      }
+    }
+  },
+  "criteria": {
+    "words": false,
+    "coverage": false,
+    "precision": false,
+    "positions": false,
+    "controls": false
+  },
+  "advance": false
+}

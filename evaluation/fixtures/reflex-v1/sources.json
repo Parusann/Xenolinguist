@@ -1,0 +1,146 @@
+{
+  "japonic": {
+    "repository": "SequenceComparison/hattorijaponic",
+    "revision": "4cc9eabeb0ce40d8b87f2bae4eb73f98d282d859",
+    "license": "CC-BY-4.0",
+    "archiveSha256": "04aa06490c97006b3c716e66a480d94ef3b4831652c598bfb9482dd5313e3a3d",
+    "files": {
+      "cldf/cldf-metadata.json": {
+        "gitBlob": "1dfb6230043c3eb0c00ee530c1a2ed536374a5a7",
+        "sha256": "d285127368d5d035f41e0cd5fae89e5ee022b4c6e4fc869bfef37f3268b1925e"
+      },
+      "cldf/cognates.csv": {
+        "gitBlob": "4926bf60dc13ccd5c676d95d114b2dda23edc290",
+        "sha256": "edb7e371cdc8d1f620fda1edbdae79792abf189dc80a5ce20ef188542f4e2548"
+      },
+      "cldf/forms.csv": {
+        "gitBlob": "1f88988a43d252a7be6df1e5fc4f501663ff7237",
+        "sha256": "49ab59a6387e1ba3d37ac5c1877e10e5da14bc92b7319e2cacbe351c2cd0284e"
+      },
+      "cldf/languages.csv": {
+        "gitBlob": "1beeb5fd7b078c4e0156de9cdcba846279b62a67",
+        "sha256": "f2389084a7409be88be6dc82bb37aaf061b13036998eeb0efca734e8e60f6cc7"
+      },
+      "cldf/parameters.csv": {
+        "gitBlob": "57f56209cca499728bbe26e9fc499f7d72c47f4e",
+        "sha256": "f24044472bec87ab96dbc76f0611fee38a2f37a2f0217b05b4e06de551b35205"
+      },
+      "cldf/sources.bib": {
+        "gitBlob": "3835880efc302d95a39ad060c2796d64c4151a15",
+        "sha256": "2aab3a0ab229f0c2fa27d75fb6409e8388e8b05a51914d1eac47530e8dba4d50"
+      },
+      "CONTRIBUTORS.md": {
+        "gitBlob": "1badec65499321e4488525081979767dd2d5359f",
+        "sha256": "16037df40b4ca5eca1a435cba1eeafd3ab66cf92b64e1cc71505758236a25bd6"
+      },
+      "LICENSE": {
+        "gitBlob": "2fb94156cd39cad415432aeb1ac5b38d5cb53e1e",
+        "sha256": "945fbcb37deca05bccd7c3ca0e261679f1f5373515504fdbad68f6f3cf6f49b9"
+      },
+      "metadata.json": {
+        "gitBlob": "86110d810ee67b9f040424c4b93e1f112b003f5f",
+        "sha256": "c1339142726c7836fa6b59bbeb0e7789df39a11860f5e8be83c0469d494a8b2e"
+      },
+      "README.md": {
+        "gitBlob": "33c6492c713fbe78075b602fec12355d29012bfa",
+        "sha256": "b1d7ca4648835e6e25485476ea72fe4ff279c23b59c29201d687a1d70edfcc4d"
+      }
+    }
+  },
+  "chapacuran": {
+    "repository": "lexibank/birchallchapacuran",
+    "revision": "38223f9c7f5694fef4d34639d5a3a8530f093e70",
+    "license": "CC-BY-4.0",
+    "archiveSha256": "9537969198db0693f678afceb2f901efdec923a7b9647f1acb199ff94251b45d",
+    "files": {
+      "cldf/cldf-metadata.json": {
+        "gitBlob": "27f492316b2e31f202ce7d1b07f28da64b4ba68a",
+        "sha256": "a169b560bbfbbfc1db4b0dd234372c7928db34d16ac0f65e800c723a8c1ca721"
+      },
+      "cldf/cognates.csv": {
+        "gitBlob": "6810b29f636f7e8f963dcdda6d64c2bb7303a345",
+        "sha256": "f5beb1284e8f19283401938cca6e1d6e8f9a1c2ce349aaa0355800363f9e737a"
+      },
+      "cldf/forms.csv": {
+        "gitBlob": "ff2f04f8a279bcd1b4bf51cd366a36231b6e155b",
+        "sha256": "cc0b32f7eda2b04c248c17c8a7ad178bb77ce0f8ffdb362a2275d6587c6f4eda"
+      },
+      "cldf/languages.csv": {
+        "gitBlob": "8073a3f60fb246effe8c7ed24332b774ea7608bf",
+        "sha256": "a51d65ed6f03ccae50569f74bb109692f7674bd889692c0bf2a651c2fb5e4b39"
+      },
+      "cldf/parameters.csv": {
+        "gitBlob": "4c8957541a3774d9c8fb89ae6337b0dac3d53d07",
+        "sha256": "7292a3e58494ccaa8cb1a8b3928cf74602b6da44a9c41d38d65308d0d2542710"
+      },
+      "cldf/sources.bib": {
+        "gitBlob": "d79e3468afa9f9dfae4ce4c6229812995df62961",
+        "sha256": "a12205f09b0cad59f58c7aab1716a4a32cb2b85c0a2c095a00865171b6ef81f3"
+      },
+      "CONTRIBUTORS.md": {
+        "gitBlob": "8fce6a2fe77a5157b65b72e7aa8d32bda87d0de7",
+        "sha256": "7ede8d752b189096da64ebf0f9b10569b7b89627800a340288718af575c89b63"
+      },
+      "LICENSE": {
+        "gitBlob": "2fb94156cd39cad415432aeb1ac5b38d5cb53e1e",
+        "sha256": "945fbcb37deca05bccd7c3ca0e261679f1f5373515504fdbad68f6f3cf6f49b9"
+      },
+      "metadata.json": {
+        "gitBlob": "f09296ebecedd7d80d14dca9f501684fc24cb11b",
+        "sha256": "b1cd0ef61ef24e47389ffa6dde649f116b3777a974bba29029f7e7cbccc2924e"
+      },
+      "README.md": {
+        "gitBlob": "ef12bbd578e65ea694261393ec27b3b1269200d5",
+        "sha256": "b3fa71b17d23d1cdae8cc9a056c834ee5c64a3e32e14cca340ab2eca73225711"
+      }
+    }
+  },
+  "kessler": {
+    "repository": "SequenceComparison/kesslersignificance",
+    "revision": "8c2c852ac7572caa899adf6517688f7cc5d126b0",
+    "license": "CC-BY-4.0",
+    "archiveSha256": "f1abb6104561c0070c5f4d598202b9860b0ec95529dfe8a094e9b5035e703018",
+    "files": {
+      "cldf/cldf-metadata.json": {
+        "gitBlob": "51a7f077ef4cfd31ab0243eb8040f87b6df40ccd",
+        "sha256": "d8d87c324bd72d93330e76884c950981ec205f51f766d989c582160f2fda7231"
+      },
+      "cldf/cognates.csv": {
+        "gitBlob": "ff5b67ab951546ffa3fc040cecc8c7a1b36658a6",
+        "sha256": "8231e46ec427d455a149c0b35c7d9eb22ab18a30d81fd44eb6d953944fae4ba7"
+      },
+      "cldf/forms.csv": {
+        "gitBlob": "dc3c7f8c146bab8d33b54a8ddefe5e0c9550288f",
+        "sha256": "36c53e58c114471bb22728bb623a1b1f39ea71f6b9ec1e0feeda93b7d2071719"
+      },
+      "cldf/languages.csv": {
+        "gitBlob": "39cb5496dd27cf3cbb5b1d6dc8688fad0a462af1",
+        "sha256": "9398f0eabd001136f4a969032bdf13b5a2f0c887cb506f94f02174c9f99d9cbc"
+      },
+      "cldf/parameters.csv": {
+        "gitBlob": "1a19aa8334c42b88880cc69abc6363353edd36d7",
+        "sha256": "4dbc6bde8e3abd16843475e30e56d902eb754a2541daeb8822e0ff94c9475a10"
+      },
+      "cldf/sources.bib": {
+        "gitBlob": "61a8df55d92c2ae398ee598fa198ded8e4d35fbf",
+        "sha256": "070ed9a4f8ed0e1ac52f1473b53637a5b65423f452799e300a52b503ad69c507"
+      },
+      "CONTRIBUTORS.md": {
+        "gitBlob": "b07dad8c6e0ed3f52fcbdf3962e914bc81d055e7",
+        "sha256": "f8a8e97f56de197ae38cb5629e4900b8f10c3f6702631975caf4ddfe7831a014"
+      },
+      "LICENSE": {
+        "gitBlob": "2fb94156cd39cad415432aeb1ac5b38d5cb53e1e",
+        "sha256": "945fbcb37deca05bccd7c3ca0e261679f1f5373515504fdbad68f6f3cf6f49b9"
+      },
+      "metadata.json": {
+        "gitBlob": "60625d65ac12a2be03e935b994f04ce347f2b7e9",
+        "sha256": "96dddf0876731283d4f777e0cb2f407ed3322da8fbeb2e003715908707765375"
+      },
+      "README.md": {
+        "gitBlob": "f2f928ca712fc41a36820f55790d5dbfded2fb33",
+        "sha256": "5527c8df53a8e512cd4b408695794825523c564ed92a2ab31a40b57d3164ff97"
+      }
+    }
+  }
+}

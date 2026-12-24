@@ -1,0 +1,4884 @@
+{
+  "inputs": "c20ceca22fae076c6f31c64b27b3be13ede1f93f71aef710513303bcc227373f",
+  "gold": "20ac9bab7fa6eecd1785228d105db2979aecc3aba5dfa109c6a3c21b5321b7ce",
+  "predictions": "fefd29b8e357d87ed72d161b11ff5a241949fb209755f4a678caaded857aa227",
+  "overall": {
+    "related": {
+      "cases": 118,
+      "selectedSecond": 18,
+      "switched": 14,
+      "gainConcepts": 4,
+      "first": {
+        "emitted": 118,
+        "exact": 15,
+        "wrong": 103,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 118,
+        "exact": 18,
+        "wrong": 100,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 9,
+        "losses": 6
+      },
+      "alignment": {
+        "emitted": 107,
+        "exact": 22,
+        "wrong": 85,
+        "abstained": 11,
+        "unsupported": 0,
+        "gains": 9,
+        "losses": 2
+      },
+      "alternateAlignment": {
+        "emitted": 104,
+        "exact": 24,
+        "wrong": 80,
+        "abstained": 14,
+        "unsupported": 0,
+        "gains": 13,
+        "losses": 4
+      },
+      "chosen": {
+        "emitted": 118,
+        "exact": 19,
+        "wrong": 99,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 4,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 11,
+        "exact": 7,
+        "wrong": 4,
+        "abstained": 107,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 8
+      }
+    },
+    "eligible": {
+      "cases": 74,
+      "selectedSecond": 18,
+      "switched": 14,
+      "gainConcepts": 4,
+      "first": {
+        "emitted": 74,
+        "exact": 13,
+        "wrong": 61,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 74,
+        "exact": 16,
+        "wrong": 58,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 9,
+        "losses": 6
+      },
+      "alignment": {
+        "emitted": 70,
+        "exact": 18,
+        "wrong": 52,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 7,
+        "losses": 2
+      },
+      "alternateAlignment": {
+        "emitted": 67,
+        "exact": 20,
+        "wrong": 47,
+        "abstained": 7,
+        "unsupported": 0,
+        "gains": 11,
+        "losses": 4
+      },
+      "chosen": {
+        "emitted": 74,
+        "exact": 17,
+        "wrong": 57,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 4,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 11,
+        "exact": 7,
+        "wrong": 4,
+        "abstained": 63,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 6
+      }
+    },
+    "cross": {
+      "cases": 67,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 67,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 67,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 67,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 67,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 27,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 40,
+        "unsupported": 27,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 27,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 40,
+        "unsupported": 27,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 67,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 67,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 67,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "mismatch": {
+      "cases": 74,
+      "selectedSecond": 18,
+      "switched": 18,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 74,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 74,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 74,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 74,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 65,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 9,
+        "unsupported": 65,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 67,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 7,
+        "unsupported": 67,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 74,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 74,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 74,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    }
+  },
+  "families": {
+    "Turkic": {
+      "related": {
+        "cases": 60,
+        "selectedSecond": 13,
+        "switched": 10,
+        "gainConcepts": 4,
+        "first": {
+          "emitted": 60,
+          "exact": 11,
+          "wrong": 49,
+          "abstained": 0,
+          "unsupported": 0,
+          "gains": 0,
+          "losses": 0
+        },
+        "second": {
+          "emitted": 60,
+          "exact": 14,
+          "wrong": 46,
+          "abstained": 0,
+          "unsupported": 0,
+          "gains": 8,
+          "losses": 5
+        },
+        "alignment": {
+          "emitted": 57,
+          "exact": 14,
+          "wrong": 43,
+          "abstained": 3,
+          "unsupported": 0,
+          "gains": 5,
+          "losses": 2
+        },
+        "alternateAlignment": {
+          "emitted": 55,
+          "exact": 18,
+          "wrong": 37,
+          "abstained": 5,
+          "unsupported": 0,
+          "gains": 10,
+          "losses": 3
+        },
+        "chosen": {
+          "emitted": 60,
+          "exact": 15,
+          "wrong": 45,
+          "abstained": 0,
+          "unsupported": 0,
+          "gains": 4,
+          "losses": 0
+        },
+        "selective": {
+          "emitted": 10,
+          "exact": 7,
+          "wrong": 3,
+          "abstained": 50,
+          "unsupported": 0,
+          "gains": 0,
+          "losses": 4
+        }
+      },
+      "eligible": {
+        "cases": 47,
+        "selectedSecond": 13,
+        "switched": 10,
+        "gainConcepts": 4,
+        "first": {
+          "emitted": 47,
+          "exact": 11,
+          "wrong": 36,
+          "abstained": 0,
+          "unsupported": 0,
+          "gains": 0,
+          "losses": 0
+        },
+        "second": {
+          "emitted": 47,
+          "exact": 14,
+          "wrong": 33,
+          "abstained": 0,
+          "unsupported": 0,
+          "gains": 8,
+          "losses": 5
+        },
+        "alignment": {
+          "emitted": 45,
+          "exact": 13,
+          "wrong": 32,
+          "abstained": 2,
+          "unsupported": 0,
+          "gains": 4,
+          "losses": 2
+        },
+        "alternateAlignment": {
+          "emitted": 43,
+          "exact": 17,
+          "wrong": 26,
+          "abstained": 4,
+          "unsupported": 0,
+          "gains": 9,
+          "losses": 3
+        },
+        "chosen": {
+          "emitted": 47,
+          "exact": 15,
+          "wrong": 32,
+          "abstained": 0,
+          "unsupported": 0,
+          "gains": 4,
+          "losses": 0
+        },
+        "selective": {
+          "emitted": 10,
+          "exact": 7,
+          "wrong": 3,
+          "abstained": 37,
+          "unsupported": 0,
+          "gains": 0,
+          "losses": 4
+        }
+      },
+      "cross": {
+        "cases": 41,
+        "selectedSecond": 0,
+        "switched": 0,
+        "gainConcepts": 0,
+        "first": {
+          "emitted": 41,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "unsupported": 41,
+          "gains": 0,
+          "losses": 0
+        },
+        "second": {
+          "emitted": 41,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "unsupported": 41,
+          "gains": 0,
+          "losses": 0
+        },
+        "alignment": {
+          "emitted": 14,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 27,
+          "unsupported": 14,
+          "gains": 0,
+          "losses": 0
+        },
+        "alternateAlignment": {
+          "emitted": 17,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 24,
+          "unsupported": 17,
+          "gains": 0,
+          "losses": 0
+        },
+        "chosen": {
+          "emitted": 41,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "unsupported": 41,
+          "gains": 0,
+          "losses": 0
+        },
+        "selective": {
+          "emitted": 0,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 41,
+          "unsupported": 0,
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "mismatch": {
+        "cases": 47,
+        "selectedSecond": 13,
+        "switched": 13,
+        "gainConcepts": 0,
+        "first": {
+          "emitted": 47,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "unsupported": 47,
+          "gains": 0,
+          "losses": 0
+        },
+        "second": {
+          "emitted": 47,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "unsupported": 47,
+          "gains": 0,
+          "losses": 0
+        },
+        "alignment": {
+          "emitted": 42,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 5,
+          "unsupported": 42,
+          "gains": 0,
+          "losses": 0
+        },
+        "alternateAlignment": {
+          "emitted": 42,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 5,
+          "unsupported": 42,
+          "gains": 0,
+          "losses": 0
+        },
+        "chosen": {
+          "emitted": 47,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "unsupported": 47,
+          "gains": 0,
+          "losses": 0
+        },
+        "selective": {
+          "emitted": 0,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 47,
+          "unsupported": 0,
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    },
+    "Tungusic": {
+      "related": {
+        "cases": 58,
+        "selectedSecond": 5,
+        "switched": 4,
+        "gainConcepts": 0,
+        "first": {
+          "emitted": 58,
+          "exact": 4,
+          "wrong": 54,
+          "abstained": 0,
+          "unsupported": 0,
+          "gains": 0,
+          "losses": 0
+        },
+        "second": {
+          "emitted": 58,
+          "exact": 4,
+          "wrong": 54,
+          "abstained": 0,
+          "unsupported": 0,
+          "gains": 1,
+          "losses": 1
+        },
+        "alignment": {
+          "emitted": 50,
+          "exact": 8,
+          "wrong": 42,
+          "abstained": 8,
+          "unsupported": 0,
+          "gains": 4,
+          "losses": 0
+        },
+        "alternateAlignment": {
+          "emitted": 49,
+          "exact": 6,
+          "wrong": 43,
+          "abstained": 9,
+          "unsupported": 0,
+          "gains": 3,
+          "losses": 1
+        },
+        "chosen": {
+          "emitted": 58,
+          "exact": 4,
+          "wrong": 54,
+          "abstained": 0,
+          "unsupported": 0,
+          "gains": 0,
+          "losses": 0
+        },
+        "selective": {
+          "emitted": 1,
+          "exact": 0,
+          "wrong": 1,
+          "abstained": 57,
+          "unsupported": 0,
+          "gains": 0,
+          "losses": 4
+        }
+      },
+      "eligible": {
+        "cases": 27,
+        "selectedSecond": 5,
+        "switched": 4,
+        "gainConcepts": 0,
+        "first": {
+          "emitted": 27,
+          "exact": 2,
+          "wrong": 25,
+          "abstained": 0,
+          "unsupported": 0,
+          "gains": 0,
+          "losses": 0
+        },
+        "second": {
+          "emitted": 27,
+          "exact": 2,
+          "wrong": 25,
+          "abstained": 0,
+          "unsupported": 0,
+          "gains": 1,
+          "losses": 1
+        },
+        "alignment": {
+          "emitted": 25,
+          "exact": 5,
+          "wrong": 20,
+          "abstained": 2,
+          "unsupported": 0,
+          "gains": 3,
+          "losses": 0
+        },
+        "alternateAlignment": {
+          "emitted": 24,
+          "exact": 3,
+          "wrong": 21,
+          "abstained": 3,
+          "unsupported": 0,
+          "gains": 2,
+          "losses": 1
+        },
+        "chosen": {
+          "emitted": 27,
+          "exact": 2,
+          "wrong": 25,
+          "abstained": 0,
+          "unsupported": 0,
+          "gains": 0,
+          "losses": 0
+        },
+        "selective": {
+          "emitted": 1,
+          "exact": 0,
+          "wrong": 1,
+          "abstained": 26,
+          "unsupported": 0,
+          "gains": 0,
+          "losses": 2
+        }
+      },
+      "cross": {
+        "cases": 26,
+        "selectedSecond": 0,
+        "switched": 0,
+        "gainConcepts": 0,
+        "first": {
+          "emitted": 26,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "unsupported": 26,
+          "gains": 0,
+          "losses": 0
+        },
+        "second": {
+          "emitted": 26,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "unsupported": 26,
+          "gains": 0,
+          "losses": 0
+        },
+        "alignment": {
+          "emitted": 13,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 13,
+          "unsupported": 13,
+          "gains": 0,
+          "losses": 0
+        },
+        "alternateAlignment": {
+          "emitted": 10,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 16,
+          "unsupported": 10,
+          "gains": 0,
+          "losses": 0
+        },
+        "chosen": {
+          "emitted": 26,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "unsupported": 26,
+          "gains": 0,
+          "losses": 0
+        },
+        "selective": {
+          "emitted": 0,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 26,
+          "unsupported": 0,
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "mismatch": {
+        "cases": 27,
+        "selectedSecond": 5,
+        "switched": 5,
+        "gainConcepts": 0,
+        "first": {
+          "emitted": 27,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "unsupported": 27,
+          "gains": 0,
+          "losses": 0
+        },
+        "second": {
+          "emitted": 27,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "unsupported": 27,
+          "gains": 0,
+          "losses": 0
+        },
+        "alignment": {
+          "emitted": 23,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 4,
+          "unsupported": 23,
+          "gains": 0,
+          "losses": 0
+        },
+        "alternateAlignment": {
+          "emitted": 25,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 2,
+          "unsupported": 25,
+          "gains": 0,
+          "losses": 0
+        },
+        "chosen": {
+          "emitted": 27,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "unsupported": 27,
+          "gains": 0,
+          "losses": 0
+        },
+        "selective": {
+          "emitted": 0,
+          "exact": 0,
+          "wrong": 0,
+          "abstained": 27,
+          "unsupported": 0,
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    }
+  },
+  "concepts": {
+    "123": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "158": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 2,
+        "exact": 1,
+        "wrong": 1,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "208": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "215": {
+      "cases": 4,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 1,
+      "first": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 1
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "321": {
+      "cases": 4,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 3,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "690": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "alignment": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "695": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 3,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 2,
+        "losses": 1
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 3,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 3,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 2,
+        "losses": 1
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 2
+      }
+    },
+    "711": {
+      "cases": 4,
+      "selectedSecond": 2,
+      "switched": 2,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 2,
+        "exact": 1,
+        "wrong": 1,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 3,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "863": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "879": {
+      "cases": 4,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "887": {
+      "cases": 4,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "897": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 3,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "987": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 2,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 2,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "1232": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "1237": {
+      "cases": 4,
+      "selectedSecond": 1,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 3,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 3,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 3,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 3,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 3,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 2,
+        "exact": 2,
+        "wrong": 0,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "1252": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "1370": {
+      "cases": 4,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 2,
+        "exact": 1,
+        "wrong": 1,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "1388": {
+      "cases": 4,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 1,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "1445": {
+      "cases": 2,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "1468": {
+      "cases": 4,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 1,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "1482": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "1519": {
+      "cases": 4,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 1,
+      "first": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "1730": {
+      "cases": 4,
+      "selectedSecond": 1,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 3,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "1749": {
+      "cases": 4,
+      "selectedSecond": 3,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 3,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 2,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 3,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 2,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 2,
+        "exact": 1,
+        "wrong": 1,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "1803": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "1884": {
+      "cases": 4,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "1959": {
+      "cases": 4,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "2098": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 1
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 1
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "2118": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "2575": {
+      "cases": 4,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      }
+    }
+  },
+  "donors": {
+    "tungusic/Evenki_Khamnigan": {
+      "cases": 1,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "tungusic/Evenki_Strelka_Chun": {
+      "cases": 1,
+      "selectedSecond": 1,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "tungusic/Evenki_Tutonchany": {
+      "cases": 5,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 5,
+        "exact": 1,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 5,
+        "exact": 1,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 5,
+        "exact": 1,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 5,
+        "exact": 1,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 5,
+        "exact": 1,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 5,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "tungusic/Hezhe": {
+      "cases": 2,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "tungusic/Jurchen": {
+      "cases": 1,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "tungusic/Kur_Urmi": {
+      "cases": 6,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 6,
+        "exact": 0,
+        "wrong": 6,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 6,
+        "exact": 0,
+        "wrong": 6,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 6,
+        "exact": 0,
+        "wrong": 6,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 6,
+        "exact": 0,
+        "wrong": 6,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 6,
+        "exact": 0,
+        "wrong": 6,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 6,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "tungusic/Manchu": {
+      "cases": 3,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "alignment": {
+        "emitted": 2,
+        "exact": 1,
+        "wrong": 1,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "chosen": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 3,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "tungusic/Nanai_Najkhin": {
+      "cases": 2,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "tungusic/Oroch": {
+      "cases": 6,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 6,
+        "exact": 1,
+        "wrong": 5,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 6,
+        "exact": 1,
+        "wrong": 5,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 6,
+        "exact": 1,
+        "wrong": 5,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 5,
+        "exact": 1,
+        "wrong": 4,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 6,
+        "exact": 1,
+        "wrong": 5,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 6,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "tungusic/Orok": {
+      "cases": 3,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 3,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "tungusic/Oroqen": {
+      "cases": 11,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 11,
+        "exact": 0,
+        "wrong": 11,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 11,
+        "exact": 1,
+        "wrong": 10,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 9,
+        "exact": 2,
+        "wrong": 7,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 2,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 8,
+        "exact": 1,
+        "wrong": 7,
+        "abstained": 3,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 11,
+        "exact": 0,
+        "wrong": 11,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 11,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "tungusic/Solon": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "tungusic/Udihe": {
+      "cases": 8,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 8,
+        "exact": 1,
+        "wrong": 7,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 8,
+        "exact": 1,
+        "wrong": 7,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 7,
+        "exact": 2,
+        "wrong": 5,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 8,
+        "exact": 2,
+        "wrong": 6,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 8,
+        "exact": 1,
+        "wrong": 7,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 8,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "tungusic/Ulcha": {
+      "cases": 2,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 2,
+        "exact": 1,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 2,
+        "exact": 1,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "tungusic/Xibe": {
+      "cases": 3,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 3,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Azeri": {
+      "cases": 1,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Baraba": {
+      "cases": 1,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "alignment": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/CrimeanTatar": {
+      "cases": 1,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Gagauz": {
+      "cases": 2,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 2,
+        "exact": 1,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "alignment": {
+        "emitted": 2,
+        "exact": 2,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 2,
+        "exact": 1,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 1
+      },
+      "chosen": {
+        "emitted": 2,
+        "exact": 1,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "turkic/KaraKalpak": {
+      "cases": 1,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 1,
+      "first": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/KarachayBalkar": {
+      "cases": 4,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Karaim": {
+      "cases": 7,
+      "selectedSecond": 2,
+      "switched": 2,
+      "gainConcepts": 1,
+      "first": {
+        "emitted": 7,
+        "exact": 2,
+        "wrong": 5,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 7,
+        "exact": 3,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 6,
+        "exact": 1,
+        "wrong": 5,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "alternateAlignment": {
+        "emitted": 6,
+        "exact": 3,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 7,
+        "exact": 3,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 3,
+        "exact": 2,
+        "wrong": 1,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Kazakh": {
+      "cases": 3,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 3,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Khakas": {
+      "cases": 4,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 1,
+      "first": {
+        "emitted": 4,
+        "exact": 0,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 4,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Khalaj": {
+      "cases": 2,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Kirghiz": {
+      "cases": 3,
+      "selectedSecond": 1,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 3,
+        "exact": 2,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "alignment": {
+        "emitted": 3,
+        "exact": 2,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "chosen": {
+        "emitted": 3,
+        "exact": 2,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "turkic/MiddleChulym": {
+      "cases": 3,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 3,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Nogai": {
+      "cases": 3,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 3,
+        "exact": 0,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 3,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/NorthAltai": {
+      "cases": 1,
+      "selectedSecond": 1,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/OldUyghur": {
+      "cases": 2,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Salar": {
+      "cases": 1,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Shor": {
+      "cases": 5,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 5,
+        "exact": 1,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 5,
+        "exact": 1,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 1
+      },
+      "alignment": {
+        "emitted": 5,
+        "exact": 0,
+        "wrong": 5,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 1
+      },
+      "chosen": {
+        "emitted": 5,
+        "exact": 1,
+        "wrong": 4,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 5,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "turkic/SouthAltai": {
+      "cases": 4,
+      "selectedSecond": 2,
+      "switched": 2,
+      "gainConcepts": 1,
+      "first": {
+        "emitted": 4,
+        "exact": 1,
+        "wrong": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 4,
+        "exact": 3,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 2,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 4,
+        "exact": 2,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 3,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Tatar": {
+      "cases": 2,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Turkish": {
+      "cases": 2,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Turkmen": {
+      "cases": 3,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 3,
+        "exact": 2,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 3,
+        "exact": 1,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      },
+      "alignment": {
+        "emitted": 3,
+        "exact": 2,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 2,
+        "exact": 2,
+        "wrong": 0,
+        "abstained": 1,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 3,
+        "exact": 2,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 1,
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "turkic/Tuvan": {
+      "cases": 2,
+      "selectedSecond": 1,
+      "switched": 1,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Uighur": {
+      "cases": 1,
+      "selectedSecond": 1,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 1,
+        "exact": 0,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "turkic/Yakut": {
+      "cases": 2,
+      "selectedSecond": 0,
+      "switched": 0,
+      "gainConcepts": 0,
+      "first": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "second": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "alignment": {
+        "emitted": 2,
+        "exact": 1,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "alternateAlignment": {
+        "emitted": 2,
+        "exact": 1,
+        "wrong": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 1,
+        "losses": 0
+      },
+      "chosen": {
+        "emitted": 2,
+        "exact": 0,
+        "wrong": 2,
+        "abstained": 0,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      },
+      "selective": {
+        "emitted": 0,
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 2,
+        "unsupported": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    }
+  },
+  "criteria": {
+    "forced": false,
+    "coverage": false,
+    "precision": true,
+    "negative": true
+  },
+  "advance": false
+}

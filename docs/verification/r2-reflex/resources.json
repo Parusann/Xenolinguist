@@ -1,0 +1,25 @@
+{
+  "freeze": "39dc8c48602093aa0bbaccdcfb5081966c5631a4",
+  "recordedUtc": "2026-12-09T05:31:41.9041696Z",
+  "cpu": "AMD Ryzen 9 7900 12-Core Processor             ",
+  "measurements": [
+    {
+      "split": "development",
+      "cases": 254,
+      "predictionsSha256": "8395787f559d83ce4c90fb2c3b9d5bdeb979f61a89e47b22481eca755afa89a8",
+      "elapsedMs": 18.318700000000035,
+      "peakProcessRssKiB": 79948,
+      "node": "v24.22.2",
+      "platform": "win32"
+    },
+    {
+      "split": "reserved",
+      "cases": 407,
+      "predictionsSha256": "8fcea77862be1ca9aa5ee44842b42eb8998030ba698064e37cd4f5d241f6db6e",
+      "elapsedMs": 31.844,
+      "peakProcessRssKiB": 63348,
+      "node": "v24.22.2",
+      "platform": "win32"
+    }
+  ]
+}

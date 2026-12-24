@@ -1,0 +1,32 @@
+{
+  "runtime": {
+    "build": "b9873-a4107133a",
+    "templateSha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+    "exeSha256": "99ac847e06a7d8515b38ce24b8aee52753003456f2a4c8c47992a42a7a932ed5",
+    "modelSha256": "6caa9ba7071e827ea4d2d06dea2781b2d9660cba90163a305ebb45d1bb00d759",
+    "actionTokenIds": [
+      32,
+      33,
+      34
+    ]
+  },
+  "settings": {
+    "grammar": "root ::= \"A\" | \"B\" | \"C\"",
+    "logit_bias": [[32, 80], [33, 80], [34, 80]],
+    "n_predict": 1,
+    "temperature": 1.0,
+    "seed": 17,
+    "top_k": 0,
+    "top_p": 1.0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "samplers": [
+      "temperature"
+    ],
+    "n_probs": 3,
+    "post_sampling_probs": true,
+    "return_tokens": true,
+    "cache_prompt": false,
+    "stream": false
+  }
+}

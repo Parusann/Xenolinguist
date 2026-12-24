@@ -1,0 +1,37 @@
+{
+  "version": "r2-reflex-1",
+  "sourceRows": {
+    "japonic": {
+      "eligible": 1982,
+      "multiple forms in language and concept": 4
+    },
+    "chapacuran": {
+      "eligible": 907,
+      "multiple forms in language and concept": 130
+    },
+    "kessler": {
+      "eligible": 1400,
+      "unclassified language or missing concept": 200
+    }
+  },
+  "splits": {
+    "development": {
+      "cases": 254,
+      "anchorConcepts": 23,
+      "queryConcepts": 44,
+      "sha256": {
+        "inputs": "eb26c16c4ceb43a2bd854bcca508e26c08c16e04c6d36c4f780b42cb79afc67c",
+        "gold": "6c58f43ddb78e290e2da225d1eae0cac2e0becfd102b351dddf3e4628b510250"
+      }
+    },
+    "reserved": {
+      "cases": 407,
+      "anchorConcepts": 82,
+      "queryConcepts": 60,
+      "sha256": {
+        "inputs": "75e58e66ad5d4607c23b765cc04f594f042bc3df1b9d07572b8cd2cb51727705",
+        "gold": "8bbcae1ede820916715bafc5b04564391031ac38fe36ef786d7ca6ff9edc7732"
+      }
+    }
+  }
+}

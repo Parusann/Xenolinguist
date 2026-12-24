@@ -1,0 +1,184 @@
+{
+  "inputs": {
+    "reflex-v1/development.inputs.jsonl": "eb26c16c4ceb43a2bd854bcca508e26c08c16e04c6d36c4f780b42cb79afc67c",
+    "reflex-v1/development.gold.jsonl": "6c58f43ddb78e290e2da225d1eae0cac2e0becfd102b351dddf3e4628b510250",
+    "selector-v1/development.requests.jsonl": "d70af7008d7ecd31fd43c381a7b03262ee4bf14bc5d975552abf08ed69d667dc",
+    "selector-v1/development.labels.jsonl": "6f8b6111d72640b5f5f07d01eb6c61a69f4ba3d60b20319516ef56cd2f022ca9"
+  },
+  "caseSha256": "a312cf62fd3381f39fd1f5fbbdb4133089698ec43a53c80dd3d0fb5e424ac09d",
+  "related": {
+    "cases": 127,
+    "before": {
+      "exact": 23,
+      "wrong": 100,
+      "abstained": 4,
+      "failures": 0,
+      "emitted": 123,
+      "gains": 0,
+      "losses": 0,
+      "changed": 0,
+      "unsupported": 0
+    },
+    "active": {
+      "exact": 24,
+      "wrong": 92,
+      "abstained": 11,
+      "failures": 0,
+      "emitted": 116,
+      "gains": 2,
+      "losses": 1,
+      "changed": 1,
+      "unsupported": 0
+    },
+    "random": {
+      "exact": 23,
+      "wrong": 97,
+      "abstained": 7,
+      "failures": 0,
+      "emitted": 120,
+      "gains": 2,
+      "losses": 2,
+      "changed": 1,
+      "unsupported": 0
+    },
+    "copy": {
+      "exact": 25,
+      "wrong": 102,
+      "abstained": 0,
+      "failures": 0,
+      "emitted": 127,
+      "gains": 2,
+      "losses": 0,
+      "changed": 0,
+      "unsupported": 0
+    },
+    "uniformExact": 23.240767,
+    "opportunities": 6,
+    "attainableChanges": 4,
+    "noUsefulOption": 98,
+    "atRisk": 9,
+    "unavoidableLosses": 0,
+    "differentChoices": 109,
+    "offers": 1848,
+    "failures": 0
+  },
+  "sensitivity": {
+    "cases": 125,
+    "before": {
+      "exact": 23,
+      "wrong": 98,
+      "abstained": 4,
+      "failures": 0,
+      "emitted": 121,
+      "gains": 0,
+      "losses": 0,
+      "changed": 0,
+      "unsupported": 0
+    },
+    "active": {
+      "exact": 24,
+      "wrong": 90,
+      "abstained": 11,
+      "failures": 0,
+      "emitted": 114,
+      "gains": 2,
+      "losses": 1,
+      "changed": 1,
+      "unsupported": 0
+    },
+    "random": {
+      "exact": 23,
+      "wrong": 95,
+      "abstained": 7,
+      "failures": 0,
+      "emitted": 118,
+      "gains": 2,
+      "losses": 2,
+      "changed": 1,
+      "unsupported": 0
+    },
+    "copy": {
+      "exact": 25,
+      "wrong": 100,
+      "abstained": 0,
+      "failures": 0,
+      "emitted": 125,
+      "gains": 2,
+      "losses": 0,
+      "changed": 0,
+      "unsupported": 0
+    },
+    "uniformExact": 23.240767,
+    "opportunities": 6,
+    "attainableChanges": 4,
+    "noUsefulOption": 96,
+    "atRisk": 9,
+    "unavoidableLosses": 0,
+    "differentChoices": 107,
+    "offers": 1818,
+    "failures": 0
+  },
+  "unrelated": {
+    "cases": 8,
+    "before": {
+      "exact": 0,
+      "wrong": 0,
+      "abstained": 1,
+      "failures": 0,
+      "emitted": 7,
+      "gains": 0,
+      "losses": 0,
+      "changed": 0,
+      "unsupported": 7
+    },
+    "active": {
+      "exact": 0,
+      "wrong": 0,
+      "abstained": 5,
+      "failures": 0,
+      "emitted": 3,
+      "gains": 0,
+      "losses": 0,
+      "changed": 0,
+      "unsupported": 3
+    },
+    "random": {
+      "exact": 0,
+      "wrong": 0,
+      "abstained": 2,
+      "failures": 0,
+      "emitted": 6,
+      "gains": 0,
+      "losses": 0,
+      "changed": 0,
+      "unsupported": 6
+    },
+    "copy": {
+      "exact": 0,
+      "wrong": 0,
+      "abstained": 0,
+      "failures": 0,
+      "emitted": 8,
+      "gains": 0,
+      "losses": 0,
+      "changed": 0,
+      "unsupported": 8
+    },
+    "uniformExact": 0,
+    "opportunities": 0,
+    "attainableChanges": 0,
+    "noUsefulOption": 0,
+    "atRisk": 0,
+    "unavoidableLosses": 0,
+    "differentChoices": 7,
+    "offers": 80,
+    "failures": 0
+  },
+  "criteria": {
+    "improvesExact": false,
+    "limitsWrong": true,
+    "limitsUnsupported": true,
+    "complete": true
+  },
+  "advance": false
+}
