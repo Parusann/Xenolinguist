@@ -41,6 +41,10 @@ jobs:
         run: node --import tsx cloud/src/verify.ts "$XENO_RESEARCH_ROOT/atlas-foundation.json"
       - name: Verify the compiled browser workflow and accessibility
         run: node --import tsx cloud/src/verify-web.ts "$XENO_RESEARCH_ROOT/atlas-browser"
+      - name: Run ten sequential comparisons and reopen the first personal report
+        run: node --import tsx cloud/src/verify-workload.ts --personal > "$XENO_RESEARCH_ROOT/atlas-personal.json"
+      - name: Check isolation between three disposable accounts
+        run: node --import tsx cloud/src/verify-workload.ts > "$XENO_RESEARCH_ROOT/atlas-workload.json"
       - name: Back up two disposable accounts and retire the source database
         run: |
           bash cloud/prepare-recovery-ci.sh
@@ -57,6 +61,8 @@ jobs:
         run: |
           mkdir -p test-results/atlas
           cp "$XENO_RESEARCH_ROOT/atlas-foundation.json" test-results/atlas/ 2>/dev/null || true
+          cp "$XENO_RESEARCH_ROOT/atlas-workload.json" test-results/atlas/ 2>/dev/null || true
+          cp "$XENO_RESEARCH_ROOT/atlas-personal.json" test-results/atlas/ 2>/dev/null || true
           cp -r "$XENO_RESEARCH_ROOT/atlas-browser" test-results/atlas/ 2>/dev/null || true
       - uses: actions/upload-artifact@v4
         if: always()

@@ -31,6 +31,8 @@ Each upload creates an immutable version. The original file remains downloadable
 
 Run a comparison from the selected version. The durable queue reports queued, running, complete, cancelled or failed work. You can cancel active work. Interrupted attempts recover within their bounded lease/retry policy.
 
+After a second comparison on the same evidence version, open **Report history**. The newest entry is marked **Latest**. You can read or export an older report while another runs. History updates in the background and keeps your selection. Choose **Latest** when you want to see the new result.
+
 ![A real evidence report from the licensed English reference exercise](screenshots/atlas-evidence-report.png)
 
 Candidate cards show shared-concept coverage and fully explained anchors. The report keeps spelling resemblance, declared segment resemblance, supported substitution rules and observed grammar separate. Open the evidence, counterexamples and source details. Missing-form outputs remain conditional hypotheses, with held-out emission and correctness counts.
@@ -73,6 +75,8 @@ Create and verify an encrypted snapshot with `pwsh -NoProfile -File scripts/atla
 Recovery snapshots on the same HDD protect against some mistakes, but do not survive loss of that drive. Add an independent recovery copy and preserve a portable recovery key before using irreplaceable submissions. The current acceptance fixtures are reproducible. Cross-machine recovery and continuous availability are outside this personal beta.
 
 ## Verification
+
+The [personal workload](atlas-jobs.md#personal-use-on-december-24-2026) checks ten sequential comparisons and reopens the first result. The [L10 browser run](verification/l10-browser.json) passed 14 scenarios including history selection during a worker restart on a 390-pixel viewport. Ten automated accessibility audits found zero violations. Manual accessibility assessment remains separate.
 
 `cloud/src/verify-web.ts` exercises the compiled service and real worker against a disposable PostgreSQL database. The R12 run passed 13 browser phases, including a saved report with repeated letters, a conflicting segment and a missing transcription. It found no page or content security policy errors. Nine automated accessibility checks reported zero violations. Human accessibility review remains separate. [R12 browser results](verification/r12-atlas-browser.json) · [Database and access checks](verification/r12-atlas-database.json) · [Earlier beta verification](verification/l9-review-browser.json) · [Job verification](atlas-jobs.md)
 

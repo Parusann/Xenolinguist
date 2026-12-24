@@ -68,12 +68,21 @@ async function reconcile(restored: AtlasConfig, catalog: Catalog) {
       await datasets.remove(row.owner_id, row.id);
       removed++;
     }
+    // Retaining a dataset does not establish that the owner still permits its use.
+    // The inventory lists owners and datasets only. Reopen with every permission off.
+    const reset = await admin.query(`UPDATE atlas.consents SET allow_comparison=false,
+      allow_publication=false,allow_training=false,updated_at=now()
+      WHERE allow_comparison OR allow_publication OR allow_training`);
+    const enabled = await admin.query(`SELECT 1 FROM atlas.consents
+      WHERE allow_comparison OR allow_publication OR allow_training LIMIT 1`);
+    if (enabled.rowCount) throw new Error('Restored consent remains enabled');
     while (await cleaner.cleanupPending()) { /* Drain the bounded cleanup batches offline. */ }
     const pending = await admin.query('SELECT 1 FROM atlas.object_gc LIMIT 1');
     const objects = (await admin.query('SELECT id,sha256,bytes FROM atlas.objects')).rows;
     if (pending.rowCount || (await store.inventory()).length !== objects.length) throw new Error('Incomplete deletion reconciliation');
     for (const object of objects) await store.read(object.id, object);
-    return { removedDatasets: removed, retainedObjects: objects.length, inventoryAsOf: catalog.observedAt };
+    return { removedDatasets: removed, disabledConsents: reset.rowCount, retainedObjects: objects.length,
+      inventoryAsOf: catalog.observedAt };
   } finally { await Promise.all([admin.end(), app.end(), worker.end()]); }
 }
 

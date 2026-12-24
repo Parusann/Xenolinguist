@@ -86,7 +86,11 @@ export function createApp(config: AtlasConfig) {
   app.post('/api/datasets/:id/versions', route(async (req, res) => res.status(201).json(await datasets.upload(res.locals.owner, req.params.id, req.body))));
   app.delete('/api/datasets/:id', route(async (req, res) => res.json(await datasets.remove(res.locals.owner, req.params.id))));
   app.get('/api/versions/:id/entries', route(async (req, res) => res.json(await datasets.entries(res.locals.owner, req.params.id, Number(req.query.offset ?? 0)))));
-  app.post('/api/versions/:id/jobs', route(async (req, res) => res.status(202).json(await jobs.create(res.locals.owner, req.params.id, req.body))));
+  app.post('/api/versions/:id/jobs', route(async (req, res) => {
+    const job = await jobs.create(res.locals.owner, req.params.id, req.body);
+    if (job.status === 'queued') worker.notifyQueued();
+    res.status(202).json(job);
+  }));
   app.get('/api/versions/:id/jobs', route(async (req, res) => res.json(await jobs.list(res.locals.owner, req.params.id))));
   app.get('/api/jobs/:id', route(async (req, res) => res.json(await jobs.detail(res.locals.owner, req.params.id))));
   app.post('/api/jobs/:id/cancel', route(async (req, res) => res.json(await jobs.cancel(res.locals.owner, req.params.id))));

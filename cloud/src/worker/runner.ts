@@ -14,6 +14,8 @@ export class AtlasWorker {
   private leaderFailed = false;
   private timer?: ReturnType<typeof setTimeout>;
   private pending?: Promise<void>;
+  private idle = false;
+  private notified = false;
   private controller?: AbortController;
   private stopping = false;
   private lastSweep = 0;
@@ -35,15 +37,35 @@ export class AtlasWorker {
     }
     client.on('error', this.onLeaderError);
     this.leader = client; this.leaderFailed = false; this.diagnostics.active = true; this.stopping = false;
-    this.schedule(0);
+    this.schedule('ready');
   }
 
-  private schedule(delay = 1000) {
+  /** Called after a local submission commits. Polling also finds work from other processes. */
+  notifyQueued() {
+    if (!this.leader || this.stopping) return;
+    if (this.pending) {
+      // The claim may have just seen an empty queue. Finish cleanup before trying again.
+      this.notified = true;
+    } else if (this.idle) {
+      clearTimeout(this.timer);
+      this.schedule('ready');
+    }
+  }
+
+  private schedule(mode: 'ready' | 'idle' | 'retry') {
     if (this.stopping) return;
+    this.idle = mode === 'idle';
     this.timer = setTimeout(() => {
-      this.pending = this.tick().catch(() => { this.diagnostics.lastError = 'worker-operation-failed'; })
-        .finally(() => { this.pending = undefined; this.schedule(); });
-    }, delay);
+      this.idle = this.notified = false;
+      this.pending = this.tick().then(claimed => {
+        this.pending = undefined;
+        this.schedule(claimed || this.notified ? 'ready' : 'idle');
+      }, () => {
+        this.pending = undefined;
+        this.diagnostics.lastError = 'worker-operation-failed';
+        this.schedule('retry');
+      });
+    }, mode === 'ready' ? 0 : 1000);
     this.timer.unref();
   }
 
@@ -152,6 +174,7 @@ export class AtlasWorker {
     if (Date.now() - this.lastSweep >= 60000) {
       await this.cleanupOrphans(); this.lastSweep = Date.now(); this.diagnostics.lastCleanupAt = new Date().toISOString();
     }
+    return job !== undefined;
   }
 
   async stop() {

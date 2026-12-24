@@ -1,0 +1,120 @@
+{
+  "version": "atlas-personal-workload-1",
+  "checkedAt": "2026-12-24T05:58:38.839Z",
+  "platform": "win32",
+  "workload": {
+    "owners": 1,
+    "sequentialComparisons": 10,
+    "entries": 5000,
+    "formLength": 96,
+    "meanings": 8,
+    "pollMs": 100,
+    "references": 6
+  },
+  "uploadMs": 167.97,
+  "firstReportReopened": true,
+  "completed": 10,
+  "timingsMs": {
+    "queue": {
+      "samples": 10,
+      "p50": 1.46,
+      "p95": 4.76,
+      "maximum": 4.76
+    },
+    "service": {
+      "samples": 10,
+      "p50": 134.63,
+      "p95": 173.99,
+      "maximum": 173.99
+    },
+    "submitToExport": {
+      "samples": 10,
+      "p50": 235.65,
+      "p95": 250.49,
+      "maximum": 250.49
+    }
+  },
+  "samples": [
+    {
+      "account": "alpha",
+      "queueMs": 4.76,
+      "serviceMs": 173.99,
+      "gapMs": null,
+      "engineMs": 69.49,
+      "submitToExportMs": 231.63
+    },
+    {
+      "account": "alpha",
+      "queueMs": 2.08,
+      "serviceMs": 146.99,
+      "gapMs": 51.18,
+      "engineMs": 72.45,
+      "submitToExportMs": 234.42
+    },
+    {
+      "account": "alpha",
+      "queueMs": 1.62,
+      "serviceMs": 134.63,
+      "gapMs": 87.02,
+      "engineMs": 69.63,
+      "submitToExportMs": 235.65
+    },
+    {
+      "account": "alpha",
+      "queueMs": 2.1,
+      "serviceMs": 135.34,
+      "gapMs": 101.37,
+      "engineMs": 73.03,
+      "submitToExportMs": 232.68
+    },
+    {
+      "account": "alpha",
+      "queueMs": 1.46,
+      "serviceMs": 128.16,
+      "gapMs": 96.52,
+      "engineMs": 67.64,
+      "submitToExportMs": 236.24
+    },
+    {
+      "account": "alpha",
+      "queueMs": 1.38,
+      "serviceMs": 128.28,
+      "gapMs": 107.89,
+      "engineMs": 68.8,
+      "submitToExportMs": 223.84
+    },
+    {
+      "account": "alpha",
+      "queueMs": 1.38,
+      "serviceMs": 135,
+      "gapMs": 95.89,
+      "engineMs": 74.3,
+      "submitToExportMs": 236.22
+    },
+    {
+      "account": "alpha",
+      "queueMs": 1.34,
+      "serviceMs": 128.94,
+      "gapMs": 100.98,
+      "engineMs": 70.28,
+      "submitToExportMs": 250.49
+    },
+    {
+      "account": "alpha",
+      "queueMs": 1.87,
+      "serviceMs": 134.67,
+      "gapMs": 123.42,
+      "engineMs": 68.64,
+      "submitToExportMs": 237.31
+    },
+    {
+      "account": "alpha",
+      "queueMs": 1.45,
+      "serviceMs": 129.86,
+      "gapMs": 100.89,
+      "engineMs": 70.14,
+      "submitToExportMs": 238.08
+    }
+  ],
+  "passed": true
+}

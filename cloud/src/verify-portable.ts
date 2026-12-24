@@ -59,14 +59,31 @@ async function prepare() {
     }
     assert.equal(saved.report?.state, 'complete');
     const source = { password: randomBytes(32).toString('hex'), directory: path.join(fixture.location, 'source-only') };
+    // Model a withdrawal without deleting Alice's data. Only this disposable database gets synthetic grants.
+    const changeConsent = async (enabled: boolean) => {
+      const url = new URL(fixture.config.adminDatabaseUrl!);
+      assert.match(url.pathname, /^\/xeno_atlas_test_[a-f0-9]{12}$/u);
+      assert.equal(url.pathname, '/' + fixture.database);
+      const admin = atlasPool(url.toString(), 1);
+      try {
+        const changed = await admin.query(`UPDATE atlas.consents SET allow_comparison=$3, allow_publication=$3,
+          allow_training=$3, updated_at=now() WHERE dataset_id=$1 AND owner_id=$2
+          AND allow_comparison<>$3 AND allow_publication<>$3 AND allow_training<>$3`, [dataset.id, a.id, enabled]);
+        assert.equal(changed.rowCount, 1);
+      } finally { await admin.end(); }
+    };
+    await changeConsent(true);
     const earlier = await createBackup(fixture.config, source);
     const previous = await exportPortable(fixture.config, source, earlier.snapshotId, directory, key);
+    assert.equal(previous.result.reconciliation.disabledConsents, 1);
+    await changeConsent(false);
     await datasets.remove(b.id, withdrawn.id);
     await fixture.runtime.worker.cleanupPending();
     const later = await createBackup(fixture.config, source);
     const latest = await exportPortable(fixture.config, source, later.snapshotId, directory, key);
+    assert.equal(latest.result.reconciliation.disabledConsents, 0);
     const proof = { database: fixture.database, selected: path.basename(previous.directory), newest: path.basename(latest.directory),
-      inventory: latest.receipt.inventory, retained: dataset.id, deletedDataset: withdrawn.id, deletedVersion: deleted.id,
+      inventory: latest.receipt.inventory, retained: dataset.id, owner: a.id, deletedDataset: withdrawn.id, deletedVersion: deleted.id,
       original: original.id, version: version.id, content: hash(content), job: job.id, report: hash(JSON.stringify(saved.report)) };
     await writeFile(path.join(directory, 'fixture.json'), JSON.stringify(proof), { flag: 'wx' });
   } finally { await fixture.cleanup(); }
@@ -88,12 +105,19 @@ async function recover() {
     restorePortable(config, target, newest, secret, inventory, proof.database);
   await assert.rejects(check(randomBytes(32).toString('hex'), proof.inventory), /wrong password|no key found/iu);
   await assert.rejects(check(key, '0'.repeat(64)), /inventory receipt/u);
+  const checkConsent = async (admin: ReturnType<typeof atlasPool>) => {
+    const consent = await admin.query(`SELECT dataset_id, owner_id, allow_comparison, allow_publication, allow_training
+      FROM atlas.consents`);
+    assert.deepEqual(consent.rows, [{ dataset_id: proof.retained, owner_id: proof.owner,
+      allow_comparison: false, allow_publication: false, allow_training: false }]);
+  };
   const inspect = async (restored: AtlasConfig) => {
     const admin = atlasPool(restored.adminDatabaseUrl!, 1);
     try {
       for (const table of ['session', 'desktop_tokens', 'desktop_grants', 'verification'])
         assert.equal((await admin.query('SELECT 1 FROM auth.' + table + ' LIMIT 1')).rowCount, 0);
       assert.equal((await admin.query('SELECT 1 FROM atlas.objects')).rowCount, 2);
+      await checkConsent(admin);
     } finally { await admin.end(); }
     const server = createServer();
     await new Promise<void>(resolve => server.listen(0, '127.0.0.1', resolve));
@@ -103,13 +127,15 @@ async function recover() {
     server.on('request', runtime.app);
     try {
       const a = await login(origin, alice), b = await login(origin, bob);
+      assert.equal(a.id, proof.owner);
       const get = (route: string, cookie: string) => request(origin, '/api/' + route, 'GET', undefined, cookie);
       const download = (id: string) => 'versions/' + id + '/download';
       assert.equal((await (await get('datasets/' + proof.retained, a.cookie)).json()).versions.length, 2);
       assert.equal(await (await get(download(proof.original), a.cookie)).text(), first);
       assert.equal(hash(await (await get(download(proof.version), a.cookie)).text()), proof.content);
       assert.equal(hash(JSON.stringify(await (await get('jobs/' + proof.job + '/report', a.cookie)).json())), proof.report);
-      for (const route of ['datasets/' + proof.retained, download(proof.version), 'jobs/' + proof.job,
+      for (const route of ['datasets/' + proof.retained, download(proof.original), download(proof.version),
+        'jobs/' + proof.job, 'jobs/' + proof.job + '/report',
         'datasets/' + proof.deletedDataset, download(proof.deletedVersion)]) assert.equal((await get(route, b.cookie)).status, 404);
     } finally { server.closeAllConnections(); await new Promise<void>(resolve => server.close(() => resolve())); await runtime.close(); }
   };
@@ -135,10 +161,12 @@ async function recover() {
   const restored = await restorePortable(config, selected, newest, key, proof.inventory, proof.database, inspect);
   assert.equal(restored.restoredAccounts, 2); assert.equal(restored.replayedReports, 1); assert.equal(restored.objects, 3);
   assert.equal(restored.reconciliation?.removedDatasets, 1);
+  assert.equal(restored.reconciliation.disabledConsents, 1);
   // Both services run on the same loopback address and share the sign-in rate limit.
   await new Promise(resolve => setTimeout(resolve, 11000));
   const latest = await restorePortable(config, newest, newest, key, proof.inventory, proof.database, inspect, !local);
   assert.equal(latest.reconciliation?.removedDatasets, 0);
+  assert.equal(latest.reconciliation.disabledConsents, 0);
   // Only the ephemeral destination runner keeps a recovered database after the verifier closes.
   if (!local) {
     assert(latest.offline);
@@ -146,6 +174,7 @@ async function recover() {
     recovered.pathname = '/' + latest.offline.database;
     const reopened = atlasPool(recovered.toString(), 1);
     try {
+      await checkConsent(reopened);
       assert.equal((await reopened.query('SELECT id FROM atlas.dataset_versions')).rowCount, 2);
       assert.equal((await reopened.query("SELECT id FROM atlas.jobs WHERE status='complete'")).rowCount, 1);
       assert.equal((await readdir(latest.offline.objects)).length, 2);
@@ -155,6 +184,7 @@ async function recover() {
   const evidence = { checkedAt: new Date().toISOString(), mode: local ? 'local-source-retired' : 'separate-ci-jobs',
     sourceDatabaseAbsent: true, limitedRoles: 3, rejected: ['wrong key', 'wrong inventory receipt', 'damaged pack'],
     signInsPerRestore: 2, privateAccessChecked: true, retainedVersions: 2, deletedEvidenceUnavailable: true,
+    retainedPermissionsDisabledBeforeSignIn: ['comparison', 'publication', 'training'],
     older: restored, latest, passed: true };
   console.log(JSON.stringify(evidence, null, 2));
   if (!local) await writeFile(path.join(config.root, 'portable-verification.json'), JSON.stringify(evidence, null, 2));

@@ -23,35 +23,48 @@ export function DatasetDetail({ id, user, sources }: { id: string; user: User; s
   </>;
 }
 
+const activeJob = (job: Job) => job.status === 'queued' || job.status === 'running';
+
 function VersionWorkspace({ version, sources }: { version: Version; sources: Source[] }) {
   const jobs = useResource<Job[]>('/api/versions/' + version.id + '/jobs'), [selected, setSelected] = useState<string>(), task = useTask();
   const current = selected ?? jobs.data?.[0]?.id;
+  // Keep unfinished history entries current even when the owner opens an older report.
+  const { data, error, loading, reload } = jobs;
+  useEffect(() => {
+    if (loading || error || !data || data.length < 2 || !data.some(activeJob)) return;
+    const timer = setTimeout(reload, 1000);
+    return () => clearTimeout(timer);
+  }, [data, error, loading, reload]);
   return <><div className="comparison-toolbar"><div><p className="eyebrow">COMPARE WITH LICENSED REFERENCES</p><h2>From patterns to possibilities.</h2></div><button className="primary" disabled={task.busy} onClick={() => void task.run(async () => {
     const job = await api<Job>('/api/versions/' + version.id + '/jobs', 'POST', { key: crypto.randomUUID() }); setSelected(job.id); jobs.reload();
   })}>{task.busy ? 'Queuing…' : 'Run comparison'}<Icon name="arrow" /></button></div>
     <p className="form-help">Uses this version and documented public references. Similarity does not establish ancestry. No model or paid API is needed.</p>
     {task.error && <Notice error>{task.error}</Notice>}{jobs.error && <Notice error>{jobs.error}<button onClick={jobs.reload}>Retry</button></Notice>}
-    {jobs.data && jobs.data.length > 1 && <label className="job-selector">Report history<select aria-label="Report history" value={current} onChange={event => setSelected(event.target.value)}>{jobs.data.map(job => <option key={job.id} value={job.id}>{new Date(job.created_at).toLocaleString()} · {job.status}</option>)}</select></label>}
-    {current ? <JobView key={current} id={current} sources={sources} /> : <div className="comparison-intro"><div className="intro-symbols" aria-hidden="true">a b c &nbsp; → &nbsp; α β γ</div><h3>Start with what the evidence supports.</h3>
+    {data && data.length > 1 && <label className="job-selector">Report history<select aria-label="Report history" value={current} onChange={event => setSelected(event.target.value)}>{data.map((job, i) => <option key={job.id} value={job.id}>{i === 0 ? 'Latest · ' : ''}{new Date(job.created_at).toLocaleString()} · {job.status}</option>)}</select></label>}
+    {current ? <JobView key={current} id={current} sources={sources} onFinished={reload} /> : <div className="comparison-intro"><div className="intro-symbols" aria-hidden="true">a b c &nbsp; → &nbsp; α β γ</div><h3>Start with what the evidence supports.</h3>
       <p>The report separates word-form similarity, supported symbol correspondences and observed grammar. It suggests the next useful observations and keeps uncertainty visible.</p></div>}
     <details className="version-provenance"><summary>Evidence rights & source</summary><dl><dt>Creator</dt><dd>{version.rights.creator}</dd><dt>Usage rights</dt><dd>{version.rights.license}</dd></dl>
       {version.rights.sourceUrl && <a href={version.rights.sourceUrl} target="_blank" rel="noreferrer">Original evidence source ↗</a>}{version.rights.notes && <p>{version.rights.notes}</p>}</details>
   </>;
 }
 
-function JobView({ id, sources }: { id: string; sources: Source[] }) {
+function JobView({ id, sources, onFinished }: { id: string; sources: Source[]; onFinished: () => void }) {
   const [job, setJob] = useState<Job>(), [error, setError] = useState(''), [retry, setRetry] = useState(0), task = useTask();
   useEffect(() => {
     const controller = new AbortController(); let timer: ReturnType<typeof setTimeout>;
+    let delay = 100;
     const poll = async () => {
       try {
         const next = await api<Job>('/api/jobs/' + id, 'GET', undefined, controller.signal);
         if (controller.signal.aborted) return; setJob(next); setError('');
-        if (['queued', 'running'].includes(next.status)) timer = setTimeout(() => void poll(), 1000);
+        if (activeJob(next)) {
+          timer = setTimeout(() => void poll(), delay);
+          delay = Math.min(1000, delay * 2);
+        } else if (delay > 100 || retry) onFinished();
       } catch (error) { if (!controller.signal.aborted) setError((error as Error).message); }
     };
     void poll(); return () => { controller.abort(); clearTimeout(timer); };
-  }, [id, retry]);
+  }, [id, retry, onFinished]);
   if (error) return <Notice error>{error}<button onClick={() => setRetry(retry + 1)}>Retry connection</button></Notice>;
   if (!job) return <p role="status">Loading comparison…</p>;
   if (job.status === 'complete' && job.report) return <Report report={job.report} job={id} sources={sources} />;

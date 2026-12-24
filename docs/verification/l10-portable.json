@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-24T05:55:14.698Z",
+  "mode": "local-source-retired",
+  "sourceDatabaseAbsent": true,
+  "limitedRoles": 3,
+  "rejected": [
+    "wrong key",
+    "wrong inventory receipt",
+    "damaged pack"
+  ],
+  "signInsPerRestore": 2,
+  "privateAccessChecked": true,
+  "retainedVersions": 2,
+  "deletedEvidenceUnavailable": true,
+  "retainedPermissionsDisabledBeforeSignIn": [
+    "comparison",
+    "publication",
+    "training"
+  ],
+  "older": {
+    "snapshotId": "889873633bb4b396373d548e5130f514378307b325e149d15541def52ffc853c",
+    "verifiedAt": "2026-12-24T05:54:57.706Z",
+    "tables": 19,
+    "objects": 3,
+    "ownerScopes": 2,
+    "replayedReports": 1,
+    "restoredAccounts": 2,
+    "sourceDatabase": "xeno_atlas_test_94d836b794c2",
+    "restoreMs": 4033.059000000001,
+    "passed": true,
+    "reconciliation": {
+      "removedDatasets": 1,
+      "disabledConsents": 1,
+      "retainedObjects": 2,
+      "inventoryAsOf": "2026-12-24T05:54:36.522Z"
+    }
+  },
+  "latest": {
+    "snapshotId": "e213ddd4d7372e49c1399c7e3016da37d0cf475e69be0508671581bec79585b2",
+    "verifiedAt": "2026-12-24T05:55:14.527Z",
+    "tables": 19,
+    "objects": 2,
+    "ownerScopes": 1,
+    "replayedReports": 1,
+    "restoredAccounts": 2,
+    "sourceDatabase": "xeno_atlas_test_94d836b794c2",
+    "restoreMs": 4769.623599999992,
+    "passed": true,
+    "reconciliation": {
+      "removedDatasets": 0,
+      "disabledConsents": 0,
+      "retainedObjects": 2,
+      "inventoryAsOf": "2026-12-24T05:54:36.522Z"
+    }
+  },
+  "passed": true
+}

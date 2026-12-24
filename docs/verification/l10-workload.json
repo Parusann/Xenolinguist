@@ -1,0 +1,173 @@
+{
+  "version": "atlas-private-workload-1",
+  "checkedAt": "2026-12-24T05:53:02.877Z",
+  "platform": "win32",
+  "workload": {
+    "owners": 3,
+    "rounds": 4,
+    "entriesPerOwner": 5000,
+    "formLength": 96,
+    "meanings": 8,
+    "pollMs": 100,
+    "references": 6
+  },
+  "checks": [
+    "Worker restart preserved a queued job and respected cancellation and dataset deletion.",
+    "Concurrent uploads and repeat submissions with identical keys stayed owner-scoped.",
+    "All accounts received four distinct reports for their own version, bytes and entry IDs.",
+    "All six ordered pairs of accounts rejected nine foreign operations apiece."
+  ],
+  "elapsedMs": 1780.83,
+  "progress": [
+    {
+      "account": "alpha",
+      "uploadMs": 433.11,
+      "completed": 4,
+      "lastCompletion": 10
+    },
+    {
+      "account": "beta",
+      "uploadMs": 435.44,
+      "completed": 4,
+      "lastCompletion": 12
+    },
+    {
+      "account": "gamma",
+      "uploadMs": 369.28,
+      "completed": 4,
+      "lastCompletion": 11
+    }
+  ],
+  "rejected": 54,
+  "timingsMs": {
+    "queue": {
+      "samples": 12,
+      "p50": 752.85,
+      "p95": 1599.18,
+      "maximum": 1599.18
+    },
+    "service": {
+      "samples": 12,
+      "p50": 133.35,
+      "p95": 147.78,
+      "maximum": 147.78
+    },
+    "betweenJobs": {
+      "samples": 11,
+      "p50": 10.66,
+      "p95": 26.95,
+      "maximum": 26.95
+    },
+    "submitToExport": {
+      "samples": 12,
+      "p50": 897.46,
+      "p95": 1766.83,
+      "maximum": 1766.83
+    }
+  },
+  "processCpuMs": 2032,
+  "maximumRssKiB": 609816,
+  "storage": {
+    "database_bytes": 19928755,
+    "object_bytes": 3578548
+  },
+  "samples": [
+    {
+      "account": "alpha",
+      "queueMs": 2.98,
+      "serviceMs": 139.78,
+      "gapMs": null,
+      "engineMs": 70.25,
+      "submitToExportMs": 250.95
+    },
+    {
+      "account": "beta",
+      "queueMs": 157.07,
+      "serviceMs": 147.78,
+      "gapMs": 14.55,
+      "engineMs": 79.52,
+      "submitToExportMs": 360.65
+    },
+    {
+      "account": "gamma",
+      "queueMs": 314.94,
+      "serviceMs": 142.41,
+      "gapMs": 10.16,
+      "engineMs": 74.16,
+      "submitToExportMs": 582.71
+    },
+    {
+      "account": "alpha",
+      "queueMs": 455.29,
+      "serviceMs": 126.56,
+      "gapMs": 2.27,
+      "engineMs": 66.27,
+      "submitToExportMs": 685.08
+    },
+    {
+      "account": "gamma",
+      "queueMs": 608.71,
+      "serviceMs": 138.67,
+      "gapMs": 26.95,
+      "engineMs": 71.19,
+      "submitToExportMs": 790.94
+    },
+    {
+      "account": "beta",
+      "queueMs": 752.85,
+      "serviceMs": 132.29,
+      "gapMs": 5.52,
+      "engineMs": 72.99,
+      "submitToExportMs": 897.46
+    },
+    {
+      "account": "alpha",
+      "queueMs": 883.17,
+      "serviceMs": 127.57,
+      "gapMs": 2.78,
+      "engineMs": 66.55,
+      "submitToExportMs": 1108.65
+    },
+    {
+      "account": "gamma",
+      "queueMs": 1017.39,
+      "serviceMs": 126.31,
+      "gapMs": 6.63,
+      "engineMs": 69.5,
+      "submitToExportMs": 1221.66
+    },
+    {
+      "account": "beta",
+      "queueMs": 1161.23,
+      "serviceMs": 133.35,
+      "gapMs": 17.6,
+      "engineMs": 74.36,
+      "submitToExportMs": 1340.77
+    },
+    {
+      "account": "alpha",
+      "queueMs": 1301.09,
+      "serviceMs": 143.69,
+      "gapMs": 10.66,
+      "engineMs": 70.04,
+      "submitToExportMs": 1547.68
+    },
+    {
+      "account": "gamma",
+      "queueMs": 1457.11,
+      "serviceMs": 127.03,
+      "gapMs": 12.44,
+      "engineMs": 68.44,
+      "submitToExportMs": 1660.12
+    },
+    {
+      "account": "beta",
+      "queueMs": 1599.18,
+      "serviceMs": 135.12,
+      "gapMs": 14.98,
+      "engineMs": 76.32,
+      "submitToExportMs": 1766.83
+    }
+  ],
+  "passed": true
+}

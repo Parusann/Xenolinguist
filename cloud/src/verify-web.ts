@@ -116,6 +116,29 @@ try {
   await expect(page.getByRole('button', { name: 'Sign out', exact: true }).filter({ visible: true })).toBeVisible();
   await screenshot('atlas-mobile-report'); await audit('mobile');
   checks.push('The mobile evidence screen fits a 390-pixel viewport and retains account controls');
+  if (!recording) {
+    const history = page.getByRole('combobox', { name: 'Report history' });
+    const exportLink = reportRegion.getByRole('link', { name: 'Export report' });
+    const original = await exportLink.getAttribute('href');
+    assert(original);
+    await fixture.runtime.worker.stop();
+    try {
+      await page.getByRole('button', { name: 'Run comparison', exact: true }).click();
+      await expect(history.locator('option').first()).toHaveText(/^Latest .* queued$/u);
+      await expect(page.getByText('Your comparison is queued.')).toBeVisible();
+      await history.selectOption({ index: 1 });
+      await expect(exportLink).toHaveAttribute('href', original);
+    } finally { await fixture.runtime.worker.start(); }
+    await expect(history.locator('option').first()).toHaveText(/^Latest .* complete$/u, { timeout: 30000 });
+    await expect(exportLink).toHaveAttribute('href', original);
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    const latest = await history.locator('option').first().getAttribute('value');
+    assert(latest);
+    await history.selectOption({ index: 0 });
+    await expect(exportLink).toHaveAttribute('href', '/api/jobs/' + latest + '/report');
+    await audit('mobile-history');
+    checks.push('Report history updates in the background while the earlier mobile report stays selected');
+  }
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.getByRole('button', { name: 'Add evidence', exact: true }).click();
   await page.getByLabel('Evidence content').fill('id,form\na,ka\na,ta\n'); await fillRights(page);
