@@ -6,6 +6,7 @@ import { chromium, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { loadConfig } from './config.js';
 import { testFixture } from './test-fixture.js';
+import { verifyRuleReview } from './verify-rule-review.js';
 import { writeCsv } from '../../shared/language-evidence.js';
 import type { ReferenceLanguage } from '../../shared/schemas/atlas-comparison.js';
 
@@ -128,6 +129,7 @@ try {
   await page.getByRole('button', { name: 'Run comparison', exact: true }).click();
   await expect(page.getByRole('region', { name: 'Evidence report', exact: true })).toContainText('too few anchored concepts', { timeout: 30000 });
   checks.push('Invalid duplicate IDs fail review and an unglossed sample produces an explicit insufficient-evidence report');
+  await verifyRuleReview(page, reportRegion, english, output, audit, screenshots, checks);
   await page.getByRole('link', { name: 'Reference atlas', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'The reference atlas.' })).toBeVisible();
   await screenshot('atlas-references'); await audit('references');

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import type { ComparisonMatch, ComparisonReport } from '../../../shared/schemas/atlas-comparison.js';
 import { percent, type Source } from './api.js';
 import { Icon, Notice } from './ui.js';
+import { Correspondences } from './Correspondences.js';
 
 export function Report({ report, job, sources }: { report: ComparisonReport; job: string; sources: Source[] }) {
   const [selected, setSelected] = useState(0), match = report.matches[selected];
@@ -33,13 +34,11 @@ function Match({ match }: { match: ComparisonMatch }) {
       <div><strong>{match.rules.length}</strong><span>Supported symbol rules</span></div><div><strong>{percent(match.featureAgreement)}</strong><span>Observed grammar agreement</span></div></div>
     <p className="form-help">Edit similarity measures aligned form resemblance. Rule coverage uses {phonetic ? 'declared phonetic segments' : 'orthographic graphemes'}. These values are not ancestry probabilities.</p>
     <div className="method-note"><strong>{match.fitsSelectedAnchors ? 'The selected anchors admit a consistent substitution model.' : 'The selected anchors do not support a consistent substitution model.'}</strong>
-      <p>{match.conflicts.length} conflicting source symbols. Shuffled-label control explained {percent(match.control.meanSystematicSupport)} of concepts on average across {match.control.shifts} shifts.</p></div>
+      <p>{match.conflicts.length} conflicting source symbols among unique, gap-free alignments. Shuffled-label control explained {percent(match.control.meanSystematicSupport)} of concepts on average across {match.control.shifts} shifts.</p></div>
     <details open className="report-section"><summary>Aligned evidence <span>{match.pairs.length} shared concepts</span></summary><div className="table-scroll"><table><thead><tr><th>Meaning</th><th>Your form</th><th>Reference form</th><th>Spelling</th></tr></thead>
       <tbody>{match.pairs.map(pair => <tr key={pair.concept}><td>{pair.meaning}<small className="subtle">{pair.queryId} / {pair.referenceId}</small></td><td className="word">{pair.queryForm}</td><td className="word">{pair.referenceForm}</td><td>{percent(pair.orthographic.similarity)}{!pair.orthographic.unique && <small className="subtle">Tied alignment</small>}</td></tr>)}</tbody></table></div>
       {match.pairs.length === 0 && <p>No meaning-labelled evidence could be aligned to this reference.</p>}</details>
-    <details className="report-section"><summary>Correspondences & counterexamples <span>{match.rules.length} supported rules</span></summary>
-      {match.rules.length ? <div className="rule-grid">{match.rules.map(rule => <div key={rule.source}><code>{rule.source} → {rule.target}</code><span>{rule.concepts.length} concepts</span><details><summary>Cited forms</summary><ul>{rule.evidence.map((entry, index) => <li key={index}>{entry.referenceId} → {entry.queryId}</li>)}</ul></details></div>)}</div> : <p>No symbol rule has enough unambiguous, distinct-word support.</p>}
-      {!!match.conflicts.length && <p>Conflicts: {match.conflicts.map(conflict => conflict.source + ' → ' + conflict.targets.join(' / ')).join(' · ')}</p>}</details>
+    <Correspondences match={match} />
     <details className="report-section"><summary>Observed grammar <span>{match.features.length} comparable observations</span></summary>{match.features.length ? match.features.map(feature => <div className="grammar-row" key={feature.key}>
       <h4>{feature.key.replaceAll('_', ' ')}</h4><p>Your observation: <strong>{feature.queryValue}</strong> · Reference: <strong>{feature.referenceValue}</strong> · {feature.state}</p>
       <p className="form-help">Your evidence: {feature.querySource}</p><a href={feature.reference.sourceUrl} target="_blank" rel="noreferrer">{feature.reference.citation}</a>

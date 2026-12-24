@@ -39,6 +39,23 @@ The English exercise deliberately compares known English with its own reference 
 
 Download the JSON evidence report for reproducibility or desktop review. It includes the original-file digest, method version, reference digests, alignments, audit and next observations. The mobile layout retains the same evidence and export controls.
 
+### Check a correspondence
+
+Open **Correspondences & counterexamples** under a reference candidate. Choose a symbol or a phonetic segment. The arrow points from the reference to your form. The view uses the report’s original comparison method, including when you reopen a saved result.
+
+The number of cited concepts measures how many meanings support the rule. The filters count **positions**. A word with two occurrences of a symbol contributes two positions, even when they tell different stories. Choose **Record IDs** to trace either occurrence to its source and uploaded record. Use **Next** to see more than five positions.
+
+| Filter | What the evidence shows |
+| --- | --- |
+| Cited | The report used this pair as evidence for the rule. |
+| Agrees | Every best alignment supports the output at this other position. |
+| Ambiguous | Some equally good alignments support it and others give a different result. |
+| Contradicts | No best alignment gives the proposed output at this position. |
+
+In the [desktop example](screenshots/atlas-correspondences.png), three modified spellings support `e → a`. In `eye → ya`, the first `e` disappears while the last one agrees with the rule. In `tree → tra`, either `e` could have disappeared. Both positions are ambiguous. [Phone view](screenshots/atlas-mobile-correspondences.png) · [English reference and CC BY 4.0 attribution](../evaluation/fixtures/reference/wold-pilot/NOTICE.md)
+
+**Conflicting symbols** have multiple outputs among the word pairs that qualified for rule fitting. Choose one to compare included and excluded examples directly. A supported rule can still have exceptions among pairs excluded by gaps or ties. Missing paired transcriptions are listed separately. Inspecting these examples leaves the downloaded report, ranking and hypotheses unchanged.
+
 The [desktop connection guide](atlas-desktop.md) explains one-time browser approval, selected-evidence transfer and proposal review. A later browser verification adds device approval and revocation, with six automated accessibility audits. [Connection workflow record](verification/l8-atlas-browser.json)
 
 ![Mobile report layout](screenshots/atlas-mobile-report.png)
@@ -57,7 +74,7 @@ Recovery snapshots on the same HDD protect against some mistakes, but do not sur
 
 ## Verification
 
-`cloud/src/verify-web.ts` exercises the compiled service and real worker against a disposable PostgreSQL database. Eleven browser phases cover enrollment, reviewed upload, original-byte download including BOM/CRLF, evidence/export, mobile use, malformed and insufficient evidence, reference provenance, desktop approval/revocation, reconnection, reviewed deletion and logout. Six automated WCAG A/AA audits reported zero violations. This does not replace a full human accessibility review. The run recorded zero page errors and zero CSP violations. [Browser verification](verification/l9-review-browser.json) · [Job verification](atlas-jobs.md) · [Final beta review](atlas-beta-review.md)
+`cloud/src/verify-web.ts` exercises the compiled service and real worker against a disposable PostgreSQL database. The R12 run passed 13 browser phases, including a saved report with repeated letters, a conflicting segment and a missing transcription. It found no page or content security policy errors. Nine automated accessibility checks reported zero violations. Human accessibility review remains separate. [R12 browser results](verification/r12-atlas-browser.json) · [Database and access checks](verification/r12-atlas-database.json) · [Earlier beta verification](verification/l9-review-browser.json) · [Job verification](atlas-jobs.md)
 
 The [91-second captioned demonstration](verification/l9-atlas-demo/atlas-demo.mp4) records this workflow against the real compiled service, PostgreSQL and bounded worker, using disposable licensed English evidence. [Transcript](verification/l9-atlas-demo/transcript.md) · [Recording manifest](verification/l9-atlas-demo/demo-manifest.json). Reproduce it with `node cloud/record-demo.mjs <output-directory-on-research-drive>` after loading the private Atlas test environment and setting `XENO_FFMPEG` to an existing FFmpeg executable. All recording output belongs on the research drive.
 
